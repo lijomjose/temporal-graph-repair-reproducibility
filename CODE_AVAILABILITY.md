@@ -1,6 +1,6 @@
 # Code and result availability
 
-This repository is the reviewable source for Online Resource 1 accompanying the manuscript *How much can consistency repair improve temporal relation extraction? A bound from predictions alone*. It contains original source, input hashes, derived aggregate/document-level result tables, an editable manuscript source and a table audit. It contains **no upstream text, event-pair prediction vectors, reference annotations, or individual edit logs**. Fetch upstream data only under the original distributor's terms; source links and exact revisions are in README.md and the input manifest.
+This repository is the reviewable source for Online Resource 1 accompanying the manuscript *How much can consistency repair improve temporal relation extraction? A bound from predictions alone*. It contains original source, input hashes, derived aggregate/document-level result tables, a table audit and figure source. It contains **no upstream text, event-pair prediction vectors, reference annotations, or individual edit logs**. Fetch upstream data only under the original distributor's terms; source links and exact revisions are in README.md and the input manifest.
 
 Public source repository: https://github.com/lijomjose/temporal-graph-repair-reproducibility. The final manuscript should cite a version-specific commit or release once the upload is verified. A GitHub repository URL is not a persistent archive DOI. **No software licence has been selected by all authors yet**. The code is visible for verification, but do not assume it grants redistribution or modification rights until a licence is added. Likewise, do not claim a DOI has been deposited.
 
@@ -17,4 +17,4 @@ export OPENBLAS_CORETYPE=SkylakeX OPENBLAS_NUM_THREADS=1
 python experiments/2026-12-support/inputs.py --fetch --raw "$work/raw" --scratch "$work/cache" --expected experiments/2026-12-support/results/input_manifest.json --manifest "$work/input_manifest.json"
 ```
 
-Use a clean `work` directory outside this repository. See README.md for the remaining analysis commands. A PDF/Word rendering of the paper may be provided separately; the `manuscript/lre/manuscript.md` source here is editable and the exact result rows can be verified with `python manuscript/lre/audit_tables.py`.
+Use a clean `work` directory outside this repository. See README.md for the remaining analysis commands. The manuscript is maintained separately. The result rows can be verified against `manuscript/lre/expected_tables.txt` with `python manuscript/lre/audit_tables.py`.

@@ -2,7 +2,7 @@
 
 [Public source repository](https://github.com/lijomjose/temporal-graph-repair-reproducibility).
 
-Public reproduction companion to **How much can consistency repair improve temporal relation extraction? A bound from predictions alone**, by Lijo M Jose, Nikhila KN and Deepu Benson. This archive contains the authors' analysis software, aggregate and document-level results, input checksums, and the manuscript and figure source. No corpus text, event-pair predictions, reference labels or individual edit lists are redistributed. All paths below are relative to the extracted folder.
+Public reproduction companion to **How much can consistency repair improve temporal relation extraction? A bound from predictions alone**, by Lijo M Jose, Nikhila KN and Deepu Benson. This archive contains the authors' analysis software, aggregate and document-level results, input checksums, and the table reference and figure source. No corpus text, event-pair predictions, reference labels or individual edit lists are redistributed. All paths below are relative to the extracted folder.
 
 ## Check the paper without downloading a corpus
 
@@ -43,6 +43,6 @@ If the upstream files are already present, use the local aliases in the manifest
 - `priority_one/`: feasibility, conflict support, chain profiles, weighted baselines and exact solvers.
 - `experiments/2026-12-support/`: adapters, prediction-only calculation, benchmark and structural checks; `design.md` records the design of the earlier paired solver comparison.
 - `results/documents.json` and `summary.json` under that directory: counts, coverage and optimization results. `unlabelled_ceiling.json`: prediction-only caps. `headroom.json`: sharp TCR score envelope. `mixed_oracle.json`: bounded OmniTemp optimum. `equality_ablation.json` and `sensitivity.json`: supplementary comparisons.
-- `manuscript/lre/`: article source, table checker and figure source. The PDF and Word manuscript are distributed separately.
+- `manuscript/lre/`: table checker, expected result rows, and figure source. The manuscript is maintained outside this public repository.
 - `CODE_AVAILABILITY.md`: hardware, kernel and hash scope; licence and archive status.
 - `SHA256SUMS.txt`: digests of the other public release members. On systems with sha256sum, run `sha256sum -c SHA256SUMS.txt` from the extracted folder.

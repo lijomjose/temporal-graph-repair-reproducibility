@@ -8,11 +8,11 @@ from pathlib import Path
 here = Path(__file__).resolve().parent
 ap = argparse.ArgumentParser()
 ap.add_argument("--results", type=Path, default=here.parents[1] / "experiments/2026-12-support/results")
-ap.add_argument("--manuscript", type=Path, default=here / "manuscript.md")
+ap.add_argument("--expected-tables", type=Path, default=here / "expected_tables.txt")
 args = ap.parse_args()
 rd = lambda name: json.loads((args.results/(name+".json")).read_text())
 docs, corners, cap, mixed = [rd(s) for s in ["documents","headroom","unlabelled_ceiling","mixed_oracle"]]
-rawrows = [line.strip() for line in args.manuscript.read_text().splitlines() if line.startswith("|")]
+rawrows = [line.strip() for line in args.expected_tables.read_text().splitlines() if line.startswith("|")]
 as_row=lambda cells: "| " + " | ".join(map(str,cells)) + " |"
 checked=[]
 def check(cells):

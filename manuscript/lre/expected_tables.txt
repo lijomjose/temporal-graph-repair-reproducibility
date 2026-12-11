@@ -1,0 +1,23 @@
+| Quantity | TCR: released neural | OmniTemp: out-of-fold lexical |
+| Documents / inconsistent documents | 25 / 10 | 20 / 19 |
+| Annotated candidate pairs | 2,646 | 2,401 |
+| Decisive predictions / decisive references | 2,605 / 2,646 | 2,324 / 2,125 |
+| Correct decisive predictions | 2,077 | 1,212 |
+| Predicted EQUAL / original VAGUE | 0 / 41 | 13 / 77 |
+| Assertions in conflict support | 64 | 709 |
+| Active blocks | 10 | 23 |
+| Largest block: events / assertions | 8 / 17 | 14 / 90 |
+| Predictor | Whole-graph rank | Support size | Active-block rank | Refined cap | Best gain with references |
+| TCR | 44.2015 | 1.2437 | 0.6180 | 0.5792 | 0.2873 (exact) |
+| OmniTemp | 77.2017 | 17.9995 | 13.5043 | 12.8703 | 2.2840–4.6234 |
+| Predictor | Repair method | Cost | Edits | Lost | Coverage | F1 |
+| TCR | Raw | — | 0 | 0 | 98.45 | 79.109 |
+| TCR | Cycle greedy | 5,416 | 14 | 4 | 97.92 | 79.167 |
+| TCR | Confidence insertion | 4,587 | 12 | 4 | 98.00 | 79.137 |
+| TCR | Primal–dual + reinsertion | 4,597 | 12 | 3 | 98.00 | 79.175 |
+| TCR | Exact minimum cost | 4,587 | 12 | 4 | 98.00 | 79.137 |
+| OmniTemp | Raw | — | 0 | 0 | 96.79 | 54.484 |
+| OmniTemp | Cycle greedy | 54,451 | 111 | 54 | 92.17 | 53.389 |
+| OmniTemp | Confidence insertion | 41,392 | 83 | 38 | 93.34 | 53.779 |
+| OmniTemp | Primal–dual + reinsertion | 35,637 | 67 | 28 | 94.00 | 54.039 |
+| OmniTemp | Exact minimum cost | 33,876 | 65 | 29 | 94.09 | 53.969 |
