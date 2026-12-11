@@ -2,7 +2,7 @@
 
 This repository is the reviewable source for Online Resource 1 accompanying the manuscript *How much can consistency repair improve temporal relation extraction? A bound from predictions alone*. It contains original source, input hashes, derived aggregate/document-level result tables, a table audit and figure source. It contains **no upstream text, event-pair prediction vectors, reference annotations, or individual edit logs**. Fetch upstream data only under the original distributor's terms; source links and exact revisions are in README.md and the input manifest.
 
-Public source repository: https://github.com/lijomjose/temporal-graph-repair-reproducibility. The final manuscript should cite a version-specific commit or release once the upload is verified. A GitHub repository URL is not a persistent archive DOI. **No software licence has been selected by all authors yet**. The code is visible for verification, but do not assume it grants redistribution or modification rights until a licence is added. Likewise, do not claim a DOI has been deposited.
+Public source repository: https://github.com/lijomjose/temporal-graph-repair-reproducibility. The final manuscript should cite a version-specific commit or release once the upload is verified. A GitHub repository URL is not a persistent archive DOI. Original Python code is licensed under Apache 2.0; original derived numerical results, figures and documentation are under CC BY 4.0. See LICENSE, DATA_LICENSE.md, NOTICE and CITATION.cff. Neither licence covers upstream datasets. A permanent archive DOI has not been deposited.
 
 ## Floating-point reproducibility
 

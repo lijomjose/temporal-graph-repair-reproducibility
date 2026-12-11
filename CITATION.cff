@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or its derived results in research, please cite this repository and the associated article when it is available."
+type: software
+title: "Weighted Temporal-Event Graph Repair: Reproducibility Package"
+authors:
+  - family-names: Jose
+    given-names: "Lijo M"
+  - family-names: KN
+    given-names: Nikhila
+  - family-names: Benson
+    given-names: Deepu
+repository-code: "https://github.com/lijomjose/temporal-graph-repair-reproducibility"
+url: "https://github.com/lijomjose/temporal-graph-repair-reproducibility"
+abstract: "Code, derived results, and evaluation checks for prediction-only temporal graph repair bounds."
+keywords:
+  - temporal relation extraction
+  - graph repair
+  - reproducibility

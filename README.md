@@ -2,6 +2,8 @@
 
 [Public source repository](https://github.com/lijomjose/temporal-graph-repair-reproducibility).
 
+Original Python source is licensed under [Apache 2.0](LICENSE), and original derived results, the figure, and documentation under [CC BY 4.0](DATA_LICENSE.md). See [citation information](CITATION.cff) and [attribution notice](NOTICE). Upstream datasets retain their own terms.
+
 Public reproduction companion to **How much can consistency repair improve temporal relation extraction? A bound from predictions alone**, by Lijo M Jose, Nikhila KN and Deepu Benson. This archive contains the authors' analysis software, aggregate and document-level results, input checksums, and the table reference and figure source. No corpus text, event-pair predictions, reference labels or individual edit lists are redistributed. All paths below are relative to the extracted folder.
 
 ## Check the paper without downloading a corpus
