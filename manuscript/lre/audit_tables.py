@@ -63,4 +63,18 @@ for corp,short in [("TCR","tcr"),("OmniTemp","omni")]:
     check([corp,*caps,gold])
 for i,key in enumerate(["Documents / inconsistent documents","Annotated candidate pairs","Decisive predictions / decisive references","Correct decisive predictions","Predicted EQUAL / original VAGUE","Assertions in conflict support","Active blocks","Largest block: events / assertions"]):
     check([key,values["TCR"][i],values["OmniTemp"][i]])
-print(f"Verified {len(checked)} data rows across Tables 1–3; four exact methods agree on all {len(docs)} documents.")
+blind_dir = args.results.parent.parent / "2026-12-blind"
+if (blind_dir / "results/blind_results.json").exists():
+    br = json.loads((blind_dir / "results/blind_results.json").read_text())["results"]
+    sealed = json.loads((blind_dir / "SEALED_DECISIONS.json").read_text())["corpora"]
+    for tag, label in [("matres", "MATRES"), ("omnitest", "OmniTemp")]:
+        r, z = br[tag], sealed[tag]
+        assert r["sealed_decision"] == z["decision"] and r["consistency_check_best_attained_gain_le_cap"]
+        gain = f'{r["best"]["gain_points"]:.4f} (exact)' if r["oracle"] == "exact" else f'{r["attained_gain_points"]:.4f}–{r["upper_gain_points"]:.4f}'
+        dp = r["exact_min_cost"]["f1"] - r["raw_micro_f1"]
+        check([label, f'{r["P"]:,}', f'{z["refined_cap_points"]:.4f}', z["decision"], f'{r["raw_micro_f1"]:.3f}', gain, f'{dp:.3f}'.replace("-", "−")])
+    tables = "Tables 1–4"
+else:
+    print(f"Table 4 (blind test) NOT checked: {blind_dir / 'results/blind_results.json'} not found.")
+    tables = "Tables 1–3"
+print(f"Verified {len(checked)} data rows across {tables}; four exact methods agree on all {len(docs)} documents.")

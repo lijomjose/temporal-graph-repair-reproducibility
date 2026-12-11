@@ -2,6 +2,6 @@ Weighted Temporal-Event Graph Repair reproducibility software
 Copyright 2026 Lijo M Jose, Nikhila KN, and Deepu Benson
 
 Original program source is available under Apache License 2.0. See LICENSE.
-Original derived numerical results, figure and explanatory documentation are available under Creative Commons Attribution 4.0 International. See DATA_LICENSE.md.
+Original derived numerical results, figures and explanatory documentation are available under Creative Commons Attribution 4.0 International. See DATA_LICENSE.md.
 
 Please credit the three named authors and cite the associated research article when appropriate. The accompanying third-party datasets and predictions retain their own terms and are not redistributed or relicensed here.

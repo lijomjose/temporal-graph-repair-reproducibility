@@ -1,0 +1,28 @@
+{
+  "sealed_at_utc": "2026-12-04T01:59:55Z",
+  "prediction_sha256": "75fe11cd0318ee8f0157124002575e0d35ab75229c5e2f0f56847153266cf8a0",
+  "rule": "one-point gain ruled out iff refined cap < 1.00 point (PROTOCOL.md section 4)",
+  "references_read": false,
+  "corpora": {
+    "matres": {
+      "P": 825,
+      "refined_cap_edits": 7,
+      "refined_cap_points": 0.426049908703591,
+      "linear_cap_points": 0.426049908703591,
+      "support_points": 1.0410287813839558,
+      "whole_graph_points": 41.38817480719794,
+      "unenumerated_blocks": 0,
+      "decision": "ruled out"
+    },
+    "omnitest": {
+      "P": 1064,
+      "refined_cap_edits": 368,
+      "refined_cap_points": 20.90909090909091,
+      "linear_cap_points": 21.322690992018245,
+      "support_points": 26.89326177698271,
+      "whole_graph_points": 76.59751037344398,
+      "unenumerated_blocks": 5,
+      "decision": "not ruled out"
+    }
+  }
+}

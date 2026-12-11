@@ -1,0 +1,69 @@
+{
+  "protocol": "PROTOCOL.md",
+  "results": {
+    "matres": {
+      "G": 728,
+      "P": 825,
+      "T": 581,
+      "accuracy_all_pairs": 0.6989247311827957,
+      "best": {
+        "correct_lost": 0,
+        "edits": 5,
+        "gain_points": 0.2416761090895175
+      },
+      "candidate_set_deviations": [],
+      "consistency_check_best_attained_gain_le_cap": true,
+      "documents": 20,
+      "exact_min_cost": {
+        "correct_lost": 2,
+        "edits": 4,
+        "f1": 74.75790832795352
+      },
+      "exact_min_cost_failures": [],
+      "insertion": {
+        "correct_lost": 2,
+        "edits": 4,
+        "f1": 74.75790832795352
+      },
+      "max_edits": 7,
+      "oracle": "exact",
+      "pairs": 837,
+      "raw_micro_f1": 74.82292337411462,
+      "refined_cap_points": 0.426049908703591,
+      "repairs": 180,
+      "sealed_decision": "ruled out",
+      "worst_gain_points": -0.4854960955108677
+    },
+    "omnitest": {
+      "G": 910,
+      "P": 1064,
+      "T": 407,
+      "accuracy_all_pairs": 0.3826247689463956,
+      "attained_correct_lost": 0,
+      "attained_edits": 122,
+      "attained_gain_points": 2.7164149056525324,
+      "candidate_set_deviations": [],
+      "consistency_check_best_attained_gain_le_cap": true,
+      "documents": 10,
+      "exact_min_cost": {
+        "correct_lost": 17,
+        "edits": 40,
+        "f1": 40.33092037228542
+      },
+      "exact_min_cost_failures": [],
+      "fallback_documents": [],
+      "insertion": {
+        "correct_lost": 28,
+        "edits": 66,
+        "f1": 39.727463312368975
+      },
+      "oracle": "bracket",
+      "pairs": 1082,
+      "raw_micro_f1": 41.23606889564336,
+      "refined_cap_points": 20.90909090909091,
+      "sealed_decision": "not ruled out",
+      "support_wrong": 256,
+      "upper_gain_points": 6.144606308081898
+    }
+  }
+}

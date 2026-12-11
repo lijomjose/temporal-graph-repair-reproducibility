@@ -11,6 +11,7 @@ here = Path(__file__).resolve().parent
 parser = argparse.ArgumentParser()
 parser.add_argument("--results", type=Path, default=here.parents[1] / "experiments/2026-12-support/results")
 parser.add_argument("--out", type=Path, default=here)
+parser.add_argument("--submission", type=Path, help="also write Fig2.eps and Fig2.tif (1200 dpi) here, as LRE asks")
 args = parser.parse_args()
 record = json.loads((args.results / "headroom.json").read_text())
 P, G, T = [record["raw"][v] for v in ["P", "G", "T"]]
@@ -34,3 +35,7 @@ ax.legend([handles[i] for i in (1,2,0)], [labels[i] for i in (1,2,0)], loc="lowe
 args.out.mkdir(parents=True, exist_ok=True)
 for ext in ["png","pdf"]:
     fig.savefig(args.out / ("tcr_frontier." + ext), dpi=360, facecolor="white")
+if args.submission:
+    args.submission.mkdir(parents=True, exist_ok=True)
+    fig.savefig(args.submission / "Fig2.eps", facecolor="white")
+    fig.savefig(args.submission / "Fig2.tif", dpi=1200, facecolor="white", pil_kwargs={"compression": "tiff_lzw"})

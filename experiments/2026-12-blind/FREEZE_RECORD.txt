@@ -1,0 +1,23 @@
+Blind-test record for "How much can consistency repair improve temporal relation extraction?
+A bound from predictions alone" (Jose, KN, Benson; prepared for submission to Language Resources and Evaluation).
+
+SHA-256 of the blind-test files, with the local git commits that added them (times are the
+committing machine's clock, UTC+05:30, and are self-attested):
+
+cd99c9486318611841a92d52591a926fdeb37cb8c794613308fd44b9b7f69d23  experiments/2026-12-blind/PROTOCOL.md
+    added in 282a9f5750297a2b72bf384a49e88e355b4b447d 2026-12-04 07:29:13 +0530
+c0872f2a17ff9ce99870c10ecb1467f26d776d7051b81028cf522739a00c6580  experiments/2026-12-blind/FREEZE.txt
+    added in 282a9f5750297a2b72bf384a49e88e355b4b447d 2026-12-04 07:29:13 +0530
+9fb7d7817f1569f26d92f2a26958fcfda050d77a6efe497e934aeb4ff7b1bf3f  experiments/2026-12-blind/SEALED_DECISIONS.json
+    added in c5246b0a33575a65e44a9af52239089df01e3f2a 2026-12-04 07:29:55 +0530
+fa8445c8efbdf4103e05cd7c4bfac59cb95f20b96765a575d44152e8d16fa390  experiments/2026-12-blind/results/blind_results.json
+    added in 3898cd5ad1d9d0b562c00cd83fdea546ca14009f 2026-12-04 07:30:47 +0530
+
+Commit order: freeze (282a9f5, protocol and code, before the test files were downloaded) ->
+seal (c5246b0, prediction-only decisions, before any test reference was read) -> unseal (3898cd5).
+The three commits fall within two minutes because the steps ran as one scripted sequence. File times
+in the audit workspace agree with that order: test files written from 07:29:24, after the freeze
+commit; the evaluation-only reference file at 07:29:59, after the seal commit.
+
+Publishing this file now shows that these files existed before submission. It cannot show the
+order above; that rests on the git history, which the manuscript describes as self-attested.

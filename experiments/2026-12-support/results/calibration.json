@@ -1,0 +1,63 @@
+{
+ "design": "Post-hoc calibration check (simulated-review item R1.3), OmniTemp development predictions only.\n\nDesign fixed before running:\n- For each outer fold k, fit ONE temperature T_k by minimising negative log-likelihood on inner\n  out-of-fold predictions over that fold's 16 training documents (4 inner folds by sorted position\n  modulo 4; same features and classifier as inputs.py). No outer-evaluation label is used for fitting.\n- Apply T_k to the frozen outer predictions: p_T proportional to p**(1/T). The argmax, and therefore\n  every label and every F1 count of the raw output, is unchanged.\n- New weights = round_half_up(1000 * max p_T). Re-run cycle greedy, confidence insertion and the exact\n  block DP with these weights and score them as in pilot.py.\n- Calibration is summarised by the expected calibration error of the top label (15 equal-width bins).\nTCR is not included: its released file has no training-set predictions from which to fit a temperature.",
+ "temperatures_by_fold": {
+  "0": 2.2096259504070823,
+  "1": 2.1232380347787294,
+  "2": 2.221676005675257,
+  "3": 2.1347619618228895,
+  "4": 2.003916531668928
+ },
+ "raw_f1": 54.48415374241402,
+ "ece_top_label": {
+  "frozen": 0.219574774323351,
+  "calibrated": 0.03708295481916787
+ },
+ "repairs": {
+  "frozen": {
+   "greedy": {
+    "edits": 111,
+    "lost": 54,
+    "cost_frozen": 54451,
+    "f1": 53.38865836791148,
+    "f1_change_vs_raw": -1.0954953745025406
+   },
+   "insertion": {
+    "edits": 83,
+    "lost": 38,
+    "cost_frozen": 41392,
+    "f1": 53.7792029317453,
+    "f1_change_vs_raw": -0.7049508106687199
+   },
+   "exact": {
+    "edits": 65,
+    "lost": 29,
+    "cost_frozen": 33876,
+    "f1": 53.96897810218978,
+    "f1_change_vs_raw": -0.5151756402242427
+   }
+  },
+  "calibrated": {
+   "greedy": {
+    "edits": 116,
+    "lost": 55,
+    "cost_frozen": 57208,
+    "f1": 53.404108008308334,
+    "f1_change_vs_raw": -1.0800457341056884
+   },
+   "insertion": {
+    "edits": 86,
+    "lost": 40,
+    "cost_frozen": 42693,
+    "f1": 53.724501489800595,
+    "f1_change_vs_raw": -0.759652252613428
+   },
+   "exact": {
+    "edits": 65,
+    "lost": 28,
+    "cost_frozen": 33894,
+    "f1": 54.01459854014598,
+    "f1_change_vs_raw": -0.46955520226804026
+   }
+  }
+ }
+}

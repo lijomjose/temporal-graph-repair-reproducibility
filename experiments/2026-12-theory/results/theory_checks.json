@@ -1,0 +1,61 @@
+{
+  "exhaustive": [
+    {
+      "n": 3,
+      "graphs": 64,
+      "infeasible": 14,
+      "minimal_infeasible": 14,
+      "graphs_strictly_better_than_conflicting_scc": 0,
+      "support_memberships": 42,
+      "appendix_a_mismatches": 0,
+      "theorem2_graphs_checked": 64,
+      "nonredundant_repairs": 92,
+      "theorem2_violations": 0,
+      "cap_attained": 64
+    },
+    {
+      "n": 4,
+      "graphs": 4096,
+      "infeasible": 2408,
+      "minimal_infeasible": 146,
+      "graphs_strictly_better_than_conflicting_scc": 168,
+      "support_memberships": 10476,
+      "appendix_a_mismatches": 0,
+      "theorem2_graphs_checked": 4096,
+      "nonredundant_repairs": 12964,
+      "theorem2_violations": 0,
+      "cap_attained": 4096
+    },
+    {
+      "n": 5,
+      "graphs": 1048576,
+      "infeasible": 905952,
+      "minimal_infeasible": 1334,
+      "graphs_strictly_better_than_conflicting_scc": 56560,
+      "support_memberships": 6058840,
+      "appendix_a_mismatches": 0,
+      "theorem2_graphs_checked": 1048576,
+      "nonredundant_repairs": 9712668,
+      "theorem2_violations": 0,
+      "cap_attained": 996972
+    }
+  ],
+  "production": [
+    {
+      "graphs": 64,
+      "unresolved_blocks": 0,
+      "fully_enumerated": 64,
+      "cap_attained": 64,
+      "refined_cap_attained": 64,
+      "repairs": 92
+    },
+    {
+      "graphs": 4096,
+      "unresolved_blocks": 0,
+      "fully_enumerated": 4096,
+      "cap_attained": 4096,
+      "refined_cap_attained": 4096,
+      "repairs": 12964
+    }
+  ]
+}

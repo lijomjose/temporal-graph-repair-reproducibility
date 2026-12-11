@@ -1,0 +1,54 @@
+{
+  "candidate_counts": {
+    "MATRES test": 837,
+    "OmniTemp test": 1082
+  },
+  "documents": {
+    "MATRES test": 20,
+    "OmniTemp test": 10
+  },
+  "matres_label_blind_check": {
+    "event_ids": 384,
+    "event_ids_mapping_to_more_than_one_token": 0,
+    "pair_keys_and_orientation_match_reference": true
+  },
+  "prediction_sha256": "75fe11cd0318ee8f0157124002575e0d35ab75229c5e2f0f56847153266cf8a0",
+  "sources": {
+    "ning/data/testset-temprel.xml": "ea7913233b893d69003bc00ec600eb59c4ec7990753f7a5ebb180f941aec49ca",
+    "ning/output/proposed_elmo_lr0.001_seed102.matres.output": "af07a7162233aebf77ed3f1c488ad736ed54ff7eac6c205c3ee45833c392fb9a",
+    "omni/test/10_final.json": "5364ad4e8d052aa78f3d4e970bf5a49cd32ed40b3d8a029d4e94398b5faed6e0",
+    "omni/test/1_final.json": "bf55e07cc3fd9a3d3253ecc6cf250fb14382816b20237054cfe71e412b95182d",
+    "omni/test/2_final.json": "81c3727092c7b69713af776c30d16a1d507296a3a0f2cd22d54143b33c480739",
+    "omni/test/3_final.json": "f9d2ab465ba640325cfe608ed49dd11443ca9d942ba2c33282a4eef89fa5a092",
+    "omni/test/4_final.json": "93b3aeb3e5c2d7b767e5dcb72ab5f71f5ebaba930ba2cc9f4e3ff9f37e86a46c",
+    "omni/test/5_final.json": "9965c77434e9355adbf063e658b4c532268e2331d93b5fa9340f652b565190e6",
+    "omni/test/6_final.json": "133cb2d1366221358a9cd3e761df1e9ec62c2dfe991aaa3ffd481f7717f19cf1",
+    "omni/test/7_final.json": "5bd24d3800bc12d04884c7f927755c757753a27d5031aee33be0287c670032ae",
+    "omni/test/8_final.json": "181152b29cfe4515505cc7f159d97dcb5ce19b73d2c8e9ad7b23e3ead7168a98",
+    "omni/test/9_final.json": "91899be28246184ac4f83139f5463193b51240db2a96ab068104cd257fc82e90",
+    "omni/train/11_final.json": "b25ab9c49336e0b79a102f49266309108620aa398af3403f38999fa4b805d337",
+    "omni/train/12_final.json": "4287a2fbd78335f4169ac82af76103695f5ca3ff5cb8fbf3d67a30d18a8c463c",
+    "omni/train/13_final.json": "7c0be73f0065cbfd6f0e7b4100f368d96fa3c087632da9a8d0f2808c07038bab",
+    "omni/train/14_final.json": "96f6ba8042b770caaadb4fb41863d94969ab2ea120eae3c70fe50cb27c9c37ed",
+    "omni/train/15_final.json": "0b10d5b817d15947e7c2b7784925e7289f886c8f2e4a77111043bef1ba65a4c8",
+    "omni/train/16_final.json": "aec2ba50f01599be46faccb4a183bece7372d5069887fd5112eedb1f05b56ca1",
+    "omni/train/17_final.json": "9c598b8a349ac96516fe1897dd3fdd3cfa395677a168d69088cf83a21f8fa64f",
+    "omni/train/18_final.json": "5994c979d2648b086028d9f24fe8a6064a9ba115e15aa9ee8f9968f55d5a5ad4",
+    "omni/train/19_final.json": "8061e14f1e19377e0681d5ec6ca84fd6f664092e3552938685e9e46108068f33",
+    "omni/train/20_final.json": "0ab26d4aca67b15d9f2c1b1884f834b4457d858c35a27afb0ad0a0bd6dc0f15c",
+    "omni/train/21_final.json": "1b99573ba189833003ac2ec9ba2b4612822119dc6f8f0ee525bc197a19c78642",
+    "omni/train/22_final.json": "1e4b97e6fb3f0d8d4c970583066e30fa60f0bc23233cb6fc9cda9badadcb3025",
+    "omni/train/23_final.json": "c57d690e8f28a4f5216528e55780eea593928068785fbadd326352aa928389ca",
+    "omni/train/24_final.json": "b4122f11349239b8dde8be5a5bb30ed56bb69c665cd4e5b86c96e769cd258dff",
+    "omni/train/25_final.json": "b794d1bb0e67a05de73d46772c219de78804bff555b665e8bab29b1f4066fb8d",
+    "omni/train/26_final.json": "77edee7fac40cf1093bede5a742c2351d611b1c549960c2d55fad45ccac9452b",
+    "omni/train/27_final.json": "be1c8d2b96953f6c2f4388dd9e46f19e47b7fed841e585b8c11e1e986fc7c81c",
+    "omni/train/28_final.json": "a2401def98792c23163544628108fcf345441e6aabc1576132871dd707e3824e",
+    "omni/train/29_final.json": "03c6ed7051f8064170560415ec9cf993ecca9ab9bad6b9aa83da0da895198bf2",
+    "omni/train/30_final.json": "c62c5aaa8d0dcb29de98201b42ca706851b80d6d2cb8b9d2463ed74f9feaa2cb"
+  },
+  "versions": {
+    "numpy": "2.3.5",
+    "sklearn": "1.8.0"
+  }
+}

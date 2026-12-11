@@ -21,3 +21,6 @@
 | OmniTemp | Confidence insertion | 41,392 | 83 | 38 | 93.34 | 53.779 |
 | OmniTemp | Primal–dual + reinsertion | 35,637 | 67 | 28 | 94.00 | 54.039 |
 | OmniTemp | Exact minimum cost | 33,876 | 65 | 29 | 94.09 | 53.969 |
+| Test set | Decisive predictions | Refined cap | Decision before references | Raw F1 | Best gain with references | F1 change, minimum-cost repair |
+| MATRES | 825 | 0.4260 | ruled out | 74.823 | 0.2417 (exact) | −0.065 |
+| OmniTemp | 1,064 | 20.9091 | not ruled out | 41.236 | 2.7164–6.1446 | −0.905 |

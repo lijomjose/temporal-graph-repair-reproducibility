@@ -1,0 +1,66 @@
+{
+ "z3": "5.4.2",
+ "results": [
+  {
+   "claim": "Theorem 1, k < P: F_repaired - F_raw <= k/(2P-k)",
+   "status": "PROVED",
+   "model": null
+  },
+  {
+   "claim": "Theorem 1, k = P: gain <= 0 <= 1",
+   "status": "PROVED",
+   "model": null
+  },
+  {
+   "claim": "Monotone: 0<=k1<k2<=P implies k1/(2P-k1) < k2/(2P-k2)",
+   "status": "PROVED",
+   "model": null
+  },
+  {
+   "claim": "Tightness: with G=A, t=A, x=0 the gain equals k/(2P-k)",
+   "status": "PROVED",
+   "model": null
+  },
+  {
+   "claim": "Decision rule: k/(2P-k) >= d >= 0 implies k >= 2Pd/(1+d)",
+   "status": "PROVED",
+   "model": null
+  },
+  {
+   "claim": "TCR need >= 52 deletions for 1 point (P=2605)",
+   "status": "EXACT OK"
+  },
+  {
+   "claim": "TCR linear cap 32 -> 0.6180",
+   "status": "EXACT OK"
+  },
+  {
+   "claim": "TCR refined cap 30 -> 0.5792 = 3/518",
+   "status": "EXACT OK"
+  },
+  {
+   "claim": "TCR support 64 -> 1.2437",
+   "status": "EXACT OK"
+  },
+  {
+   "claim": "TCR whole-graph 1597 -> 44.2015",
+   "status": "EXACT OK"
+  },
+  {
+   "claim": "OmniTemp 2025/709/553/530 -> 77.2017/17.9995/13.5043/12.8703",
+   "status": "EXACT OK"
+  },
+  {
+   "claim": "MATRES blind cap 7 (P=825) -> 0.4260 < 1",
+   "status": "EXACT OK"
+  },
+  {
+   "claim": "MATRES blind support 17 -> 1.0410 >= 1",
+   "status": "EXACT OK"
+  },
+  {
+   "claim": "OmniTemp blind cap 368 (P=1064) -> 20.9091",
+   "status": "EXACT OK"
+  }
+ ]
+}

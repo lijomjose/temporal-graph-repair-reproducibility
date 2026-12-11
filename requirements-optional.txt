@@ -1,0 +1,5 @@
+# Optional extras, not needed for the main analysis (requirements.txt).
+# Figures (manuscript/lre/figure.py, figure2.py):
+matplotlib==3.11.2
+# Machine-checked Theorem 1 (experiments/2026-12-support/check_theorem1_z3.py):
+z3-solver==5.4.2.0
