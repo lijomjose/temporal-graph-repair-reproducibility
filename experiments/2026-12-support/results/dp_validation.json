@@ -1,0 +1,7 @@
+{
+  "seed": 20261202,
+  "instances": 684,
+  "instances_with_equality": 554,
+  "mismatches": 0,
+  "reference": "exhaustive rank assignments on 3-6 vertices; integer weights 0-9; direct and block DP both checked"
+}

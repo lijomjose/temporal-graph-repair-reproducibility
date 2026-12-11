@@ -1,0 +1,157 @@
+{
+  "attained_f1_lower_bound_on_best": 0.5676814988290398,
+  "documents": {
+    "omni-11": {
+      "G": 90,
+      "P": 104,
+      "T": 49,
+      "false_deletions_attained": 3,
+      "support_false": 6
+    },
+    "omni-12": {
+      "G": 114,
+      "P": 120,
+      "T": 57,
+      "false_deletions_attained": 16,
+      "support_false": 21
+    },
+    "omni-13": {
+      "G": 117,
+      "P": 111,
+      "T": 64,
+      "false_deletions_attained": 17,
+      "support_false": 34
+    },
+    "omni-14": {
+      "G": 106,
+      "P": 117,
+      "T": 32,
+      "false_deletions_attained": 3,
+      "support_false": 7
+    },
+    "omni-15": {
+      "G": 67,
+      "P": 91,
+      "T": 46,
+      "false_deletions_attained": 3,
+      "support_false": 6
+    },
+    "omni-16": {
+      "G": 132,
+      "P": 135,
+      "T": 66,
+      "false_deletions_attained": 21,
+      "support_false": 48
+    },
+    "omni-17": {
+      "G": 111,
+      "P": 136,
+      "T": 77,
+      "false_deletions_attained": 5,
+      "support_false": 20
+    },
+    "omni-18": {
+      "G": 70,
+      "P": 78,
+      "T": 51,
+      "false_deletions_attained": 13,
+      "support_false": 27
+    },
+    "omni-19": {
+      "G": 136,
+      "P": 136,
+      "T": 79,
+      "false_deletions_attained": 14,
+      "support_false": 28
+    },
+    "omni-20": {
+      "G": 104,
+      "P": 118,
+      "T": 53,
+      "false_deletions_attained": 13,
+      "support_false": 21
+    },
+    "omni-21": {
+      "G": 133,
+      "P": 136,
+      "T": 73,
+      "false_deletions_attained": 4,
+      "support_false": 5
+    },
+    "omni-22": {
+      "G": 84,
+      "P": 69,
+      "T": 31,
+      "false_deletions_attained": 8,
+      "support_false": 14
+    },
+    "omni-23": {
+      "G": 100,
+      "P": 90,
+      "T": 63,
+      "false_deletions_attained": 0,
+      "support_false": 0
+    },
+    "omni-24": {
+      "G": 74,
+      "P": 117,
+      "T": 27,
+      "false_deletions_attained": 3,
+      "support_false": 7
+    },
+    "omni-25": {
+      "G": 107,
+      "P": 120,
+      "T": 90,
+      "false_deletions_attained": 7,
+      "support_false": 12
+    },
+    "omni-26": {
+      "G": 136,
+      "P": 153,
+      "T": 81,
+      "false_deletions_attained": 16,
+      "support_false": 24
+    },
+    "omni-27": {
+      "G": 107,
+      "P": 106,
+      "T": 57,
+      "false_deletions_attained": 11,
+      "support_false": 24
+    },
+    "omni-28": {
+      "G": 66,
+      "P": 105,
+      "T": 42,
+      "false_deletions_attained": 14,
+      "support_false": 23
+    },
+    "omni-29": {
+      "G": 143,
+      "P": 153,
+      "T": 98,
+      "false_deletions_attained": 4,
+      "support_false": 14
+    },
+    "omni-30": {
+      "G": 128,
+      "P": 129,
+      "T": 76,
+      "false_deletions_attained": 4,
+      "support_false": 7
+    }
+  },
+  "orders_per_block": 36,
+  "raw_f1": 0.5448415374241402,
+  "scope": "Gold-assisted OmniTemp training OOF diagnostic only; interval, not exact ceiling or predictor performance.",
+  "seed": 20261203,
+  "support_only_upper_bound_on_best": 0.5910753474762254,
+  "totals": {
+    "G": 2125,
+    "P": 2324,
+    "T": 1212,
+    "false_deletions_attained": 179,
+    "support_false": 348
+  }
+}

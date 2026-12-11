@@ -1,0 +1,6033 @@
+[
+  {
+    "block_edge_sizes": [
+      10
+    ],
+    "block_event_sizes": [
+      5
+    ],
+    "blocks": 1,
+    "coarse_scc": 10,
+    "corpus": "OmniTemp",
+    "correct_supported_feasible": true,
+    "decisive": 104,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 15,
+    "gold_decisive": 90,
+    "id": "omni-11",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 103,
+        "cost": 543,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0002682540000478184,
+        "feasible": true,
+        "lb": 543,
+        "removed_correct": 0,
+        "tie_class_counts": [
+          5
+        ],
+        "tp": 49,
+        "transitions": 80
+      },
+      "blocks_mip": {
+        "asserted": 103,
+        "cost": 543,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.008174333000170009,
+        "feasible": true,
+        "lb": 543,
+        "removed_correct": 0,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 49
+      },
+      "full_mip": {
+        "asserted": 103,
+        "cost": 543,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.006444509999937509,
+        "feasible": true,
+        "lb": 543,
+        "removed_correct": 0,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 49
+      },
+      "greedy": {
+        "asserted": 100,
+        "cost": 2057,
+        "deleted_outside_support": 0,
+        "edits": 4,
+        "elapsed": 0.000683173999959763,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 2,
+        "tp": 47
+      },
+      "ihs": {
+        "asserted": 103,
+        "cost": 543,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.00046486299993375724,
+        "feasible": true,
+        "lb": 543,
+        "removed_correct": 0,
+        "tp": 49
+      },
+      "insertion": {
+        "asserted": 103,
+        "cost": 543,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0036798670000735,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 49
+      },
+      "matched_mip": {
+        "asserted": 100,
+        "cost": 2004,
+        "deleted_outside_support": 0,
+        "edits": 4,
+        "elapsed": 0.002062651000187543,
+        "feasible": true,
+        "lb": 2004,
+        "removed_correct": 2,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 47
+      },
+      "primal_dual": {
+        "asserted": 103,
+        "cost": 543,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0004543079999166366,
+        "feasible": true,
+        "lb": 543,
+        "removed_correct": 0,
+        "tp": 49
+      },
+      "raw": {
+        "asserted": 104,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 5.7884999932866776e-05,
+        "feasible": false,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 49
+      }
+    },
+    "pairs": 105,
+    "strict_only_feasible": false,
+    "support": 10,
+    "wrong_in_support": 6
+  },
+  {
+    "block_edge_sizes": [
+      6,
+      28
+    ],
+    "block_event_sizes": [
+      4,
+      8
+    ],
+    "blocks": 2,
+    "coarse_scc": 34,
+    "corpus": "OmniTemp",
+    "correct_supported_feasible": true,
+    "decisive": 120,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 16,
+    "gold_decisive": 114,
+    "id": "omni-12",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 117,
+        "cost": 1881,
+        "deleted_outside_support": 0,
+        "edits": 3,
+        "elapsed": 0.0007293409998965217,
+        "feasible": true,
+        "lb": 1881,
+        "removed_correct": 3,
+        "tie_class_counts": [
+          4,
+          8
+        ],
+        "tp": 54,
+        "transitions": 1056
+      },
+      "blocks_mip": {
+        "asserted": 117,
+        "cost": 1881,
+        "deleted_outside_support": 0,
+        "edits": 3,
+        "elapsed": 0.005155685999852722,
+        "feasible": true,
+        "lb": 1881,
+        "removed_correct": 3,
+        "solver_calls": 2,
+        "statuses": [
+          "optimal",
+          "optimal"
+        ],
+        "tp": 54
+      },
+      "full_mip": {
+        "asserted": 117,
+        "cost": 1881,
+        "deleted_outside_support": 0,
+        "edits": 3,
+        "elapsed": 0.01398674500001107,
+        "feasible": true,
+        "lb": 1881,
+        "removed_correct": 3,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 54
+      },
+      "greedy": {
+        "asserted": 113,
+        "cost": 3590,
+        "deleted_outside_support": 0,
+        "edits": 7,
+        "elapsed": 0.0006102969998664776,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 3,
+        "tp": 54
+      },
+      "ihs": {
+        "asserted": 117,
+        "cost": 1881,
+        "deleted_outside_support": 0,
+        "edits": 3,
+        "elapsed": 0.0009379480000006879,
+        "feasible": true,
+        "lb": 1881,
+        "removed_correct": 3,
+        "tp": 54
+      },
+      "insertion": {
+        "asserted": 115,
+        "cost": 2552,
+        "deleted_outside_support": 0,
+        "edits": 5,
+        "elapsed": 0.004284045999838781,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 3,
+        "tp": 54
+      },
+      "matched_mip": {
+        "asserted": 113,
+        "cost": 3490,
+        "deleted_outside_support": 0,
+        "edits": 7,
+        "elapsed": 0.003664055000172084,
+        "feasible": true,
+        "lb": 3490,
+        "removed_correct": 4,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 53
+      },
+      "primal_dual": {
+        "asserted": 117,
+        "cost": 1881,
+        "deleted_outside_support": 0,
+        "edits": 3,
+        "elapsed": 0.0008561079998798959,
+        "feasible": true,
+        "lb": 1881,
+        "removed_correct": 3,
+        "tp": 54
+      },
+      "raw": {
+        "asserted": 120,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 5.85860000228422e-05,
+        "feasible": false,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 57
+      }
+    },
+    "pairs": 120,
+    "strict_only_feasible": false,
+    "support": 34,
+    "wrong_in_support": 21
+  },
+  {
+    "block_edge_sizes": [
+      60
+    ],
+    "block_event_sizes": [
+      12
+    ],
+    "blocks": 1,
+    "coarse_scc": 60,
+    "corpus": "OmniTemp",
+    "correct_supported_feasible": true,
+    "decisive": 111,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 16,
+    "gold_decisive": 117,
+    "id": "omni-13",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 109,
+        "cost": 1049,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.015127530999961891,
+        "feasible": true,
+        "lb": 1049,
+        "removed_correct": 1,
+        "tie_class_counts": [
+          12
+        ],
+        "tp": 63,
+        "transitions": 24576
+      },
+      "blocks_mip": {
+        "asserted": 109,
+        "cost": 1049,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.0046481009999297385,
+        "feasible": true,
+        "lb": 1049,
+        "removed_correct": 1,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 63
+      },
+      "full_mip": {
+        "asserted": 109,
+        "cost": 1049,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.009472069999901578,
+        "feasible": true,
+        "lb": 1049,
+        "removed_correct": 1,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 63
+      },
+      "greedy": {
+        "asserted": 109,
+        "cost": 1049,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.0003516970000418951,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 1,
+        "tp": 63
+      },
+      "ihs": {
+        "asserted": 109,
+        "cost": 1049,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.000683373999891046,
+        "feasible": true,
+        "lb": 1049,
+        "removed_correct": 1,
+        "tp": 63
+      },
+      "insertion": {
+        "asserted": 109,
+        "cost": 1049,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.003635331999930713,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 1,
+        "tp": 63
+      },
+      "matched_mip": {
+        "asserted": 109,
+        "cost": 1049,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.00337102399998912,
+        "feasible": true,
+        "lb": 1049,
+        "removed_correct": 1,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 63
+      },
+      "primal_dual": {
+        "asserted": 109,
+        "cost": 1049,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.00045731200020782126,
+        "feasible": true,
+        "lb": 1049,
+        "removed_correct": 1,
+        "tp": 63
+      },
+      "raw": {
+        "asserted": 111,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 5.429999987427436e-05,
+        "feasible": false,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 64
+      }
+    },
+    "pairs": 120,
+    "strict_only_feasible": false,
+    "support": 60,
+    "wrong_in_support": 34
+  },
+  {
+    "block_edge_sizes": [
+      10
+    ],
+    "block_event_sizes": [
+      5
+    ],
+    "blocks": 1,
+    "coarse_scc": 10,
+    "corpus": "OmniTemp",
+    "correct_supported_feasible": true,
+    "decisive": 117,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 16,
+    "gold_decisive": 106,
+    "id": "omni-14",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 116,
+        "cost": 342,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.00026381699990452034,
+        "feasible": true,
+        "lb": 342,
+        "removed_correct": 0,
+        "tie_class_counts": [
+          5
+        ],
+        "tp": 32,
+        "transitions": 80
+      },
+      "blocks_mip": {
+        "asserted": 116,
+        "cost": 342,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0013304349999998522,
+        "feasible": true,
+        "lb": 342,
+        "removed_correct": 0,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 32
+      },
+      "full_mip": {
+        "asserted": 116,
+        "cost": 342,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0019549630001165497,
+        "feasible": true,
+        "lb": 342,
+        "removed_correct": 0,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 32
+      },
+      "greedy": {
+        "asserted": 116,
+        "cost": 342,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0003154129999529687,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 32
+      },
+      "ihs": {
+        "asserted": 116,
+        "cost": 342,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.00042523499996605096,
+        "feasible": true,
+        "lb": 342,
+        "removed_correct": 0,
+        "tp": 32
+      },
+      "insertion": {
+        "asserted": 116,
+        "cost": 342,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.004289463000077376,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 32
+      },
+      "matched_mip": {
+        "asserted": 116,
+        "cost": 342,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0012951129999692057,
+        "feasible": true,
+        "lb": 342,
+        "removed_correct": 0,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 32
+      },
+      "primal_dual": {
+        "asserted": 116,
+        "cost": 342,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.00034966399994118547,
+        "feasible": true,
+        "lb": 342,
+        "removed_correct": 0,
+        "tp": 32
+      },
+      "raw": {
+        "asserted": 117,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 6.106000000727363e-05,
+        "feasible": false,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 32
+      }
+    },
+    "pairs": 120,
+    "strict_only_feasible": false,
+    "support": 10,
+    "wrong_in_support": 7
+  },
+  {
+    "block_edge_sizes": [
+      10
+    ],
+    "block_event_sizes": [
+      5
+    ],
+    "blocks": 1,
+    "coarse_scc": 10,
+    "corpus": "OmniTemp",
+    "correct_supported_feasible": true,
+    "decisive": 91,
+    "equal_decisive": 2,
+    "equal_in_support": 1,
+    "events": 14,
+    "gold_decisive": 67,
+    "id": "omni-15",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 90,
+        "cost": 906,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.00023481499988520227,
+        "feasible": true,
+        "lb": 906,
+        "removed_correct": 0,
+        "tie_class_counts": [
+          6
+        ],
+        "tp": 46,
+        "transitions": 88
+      },
+      "blocks_mip": {
+        "asserted": 90,
+        "cost": 906,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.002500425000107498,
+        "feasible": true,
+        "lb": 906,
+        "removed_correct": 0,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 46
+      },
+      "full_mip": {
+        "asserted": 90,
+        "cost": 906,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.004341320000094129,
+        "feasible": true,
+        "lb": 906,
+        "removed_correct": 0,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 46
+      },
+      "greedy": {
+        "asserted": 86,
+        "cost": 2548,
+        "deleted_outside_support": 0,
+        "edits": 5,
+        "elapsed": 0.00040555599980507395,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 3,
+        "tp": 43
+      },
+      "ihs": {
+        "asserted": 90,
+        "cost": 906,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.00044355199997880845,
+        "feasible": true,
+        "lb": 906,
+        "removed_correct": 0,
+        "tp": 46
+      },
+      "insertion": {
+        "asserted": 86,
+        "cost": 2548,
+        "deleted_outside_support": 0,
+        "edits": 5,
+        "elapsed": 0.0025982590000239725,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 3,
+        "tp": 43
+      },
+      "matched_mip": {
+        "asserted": 86,
+        "cost": 2548,
+        "deleted_outside_support": 0,
+        "edits": 5,
+        "elapsed": 0.0019548029999896244,
+        "feasible": true,
+        "lb": 2548,
+        "removed_correct": 3,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 43
+      },
+      "primal_dual": {
+        "asserted": 90,
+        "cost": 906,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.00037971799997649214,
+        "feasible": true,
+        "lb": 906,
+        "removed_correct": 0,
+        "tp": 46
+      },
+      "raw": {
+        "asserted": 91,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 5.220699995334144e-05,
+        "feasible": false,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 46
+      }
+    },
+    "pairs": 91,
+    "strict_only_feasible": true,
+    "support": 10,
+    "wrong_in_support": 6
+  },
+  {
+    "block_edge_sizes": [
+      90
+    ],
+    "block_event_sizes": [
+      14
+    ],
+    "blocks": 1,
+    "coarse_scc": 90,
+    "corpus": "OmniTemp",
+    "correct_supported_feasible": true,
+    "decisive": 135,
+    "equal_decisive": 1,
+    "equal_in_support": 1,
+    "events": 17,
+    "gold_decisive": 132,
+    "id": "omni-16",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 126,
+        "cost": 4160,
+        "deleted_outside_support": 0,
+        "edits": 9,
+        "elapsed": 0.06547341599980427,
+        "feasible": true,
+        "lb": 4160,
+        "removed_correct": 5,
+        "tie_class_counts": [
+          15
+        ],
+        "tp": 61,
+        "transitions": 118784
+      },
+      "blocks_mip": {
+        "asserted": 126,
+        "cost": 4160,
+        "deleted_outside_support": 0,
+        "edits": 9,
+        "elapsed": 0.019379679999929067,
+        "feasible": true,
+        "lb": 4160,
+        "removed_correct": 5,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 61
+      },
+      "full_mip": {
+        "asserted": 126,
+        "cost": 4160,
+        "deleted_outside_support": 0,
+        "edits": 9,
+        "elapsed": 0.015192935999948531,
+        "feasible": true,
+        "lb": 4160,
+        "removed_correct": 5,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 61
+      },
+      "greedy": {
+        "asserted": 125,
+        "cost": 4644,
+        "deleted_outside_support": 0,
+        "edits": 10,
+        "elapsed": 0.0007919729998775438,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 6,
+        "tp": 60
+      },
+      "ihs": {
+        "asserted": 126,
+        "cost": 4160,
+        "deleted_outside_support": 0,
+        "edits": 9,
+        "elapsed": 0.03581308799994076,
+        "feasible": true,
+        "lb": 4160,
+        "removed_correct": 5,
+        "tp": 61
+      },
+      "insertion": {
+        "asserted": 126,
+        "cost": 4160,
+        "deleted_outside_support": 0,
+        "edits": 9,
+        "elapsed": 0.005074487999991106,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 5,
+        "tp": 61
+      },
+      "matched_mip": {
+        "asserted": 125,
+        "cost": 4528,
+        "deleted_outside_support": 0,
+        "edits": 10,
+        "elapsed": 0.006883455999968646,
+        "feasible": true,
+        "lb": 4528,
+        "removed_correct": 6,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 60
+      },
+      "primal_dual": {
+        "asserted": 125,
+        "cost": 5106,
+        "deleted_outside_support": 0,
+        "edits": 10,
+        "elapsed": 0.0017098830001032184,
+        "feasible": true,
+        "lb": 3218,
+        "removed_correct": 4,
+        "tp": 62
+      },
+      "raw": {
+        "asserted": 135,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00011305600014566153,
+        "feasible": false,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 66
+      }
+    },
+    "pairs": 136,
+    "strict_only_feasible": false,
+    "support": 90,
+    "wrong_in_support": 48
+  },
+  {
+    "block_edge_sizes": [
+      45
+    ],
+    "block_event_sizes": [
+      10
+    ],
+    "blocks": 1,
+    "coarse_scc": 45,
+    "corpus": "OmniTemp",
+    "correct_supported_feasible": true,
+    "decisive": 136,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 17,
+    "gold_decisive": 111,
+    "id": "omni-17",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 134,
+        "cost": 948,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.0029973250000239204,
+        "feasible": true,
+        "lb": 948,
+        "removed_correct": 0,
+        "tie_class_counts": [
+          10
+        ],
+        "tp": 77,
+        "transitions": 5120
+      },
+      "blocks_mip": {
+        "asserted": 134,
+        "cost": 948,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.004292699000188804,
+        "feasible": true,
+        "lb": 948,
+        "removed_correct": 0,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 77
+      },
+      "full_mip": {
+        "asserted": 134,
+        "cost": 948,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.006884577000164427,
+        "feasible": true,
+        "lb": 948,
+        "removed_correct": 0,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 77
+      },
+      "greedy": {
+        "asserted": 131,
+        "cost": 2342,
+        "deleted_outside_support": 0,
+        "edits": 5,
+        "elapsed": 0.0005418069999905128,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 2,
+        "tp": 75
+      },
+      "ihs": {
+        "asserted": 134,
+        "cost": 948,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.0011251139999330917,
+        "feasible": true,
+        "lb": 948,
+        "removed_correct": 0,
+        "tp": 77
+      },
+      "insertion": {
+        "asserted": 134,
+        "cost": 948,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.005796056999997745,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 77
+      },
+      "matched_mip": {
+        "asserted": 131,
+        "cost": 2162,
+        "deleted_outside_support": 0,
+        "edits": 5,
+        "elapsed": 0.003963264000049094,
+        "feasible": true,
+        "lb": 2162,
+        "removed_correct": 1,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 76
+      },
+      "primal_dual": {
+        "asserted": 134,
+        "cost": 948,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.0007965209999838407,
+        "feasible": true,
+        "lb": 532,
+        "removed_correct": 0,
+        "tp": 77
+      },
+      "raw": {
+        "asserted": 136,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 6.39039999441593e-05,
+        "feasible": false,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 77
+      }
+    },
+    "pairs": 136,
+    "strict_only_feasible": false,
+    "support": 45,
+    "wrong_in_support": 20
+  },
+  {
+    "block_edge_sizes": [
+      78
+    ],
+    "block_event_sizes": [
+      13
+    ],
+    "blocks": 1,
+    "coarse_scc": 78,
+    "corpus": "OmniTemp",
+    "correct_supported_feasible": true,
+    "decisive": 78,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 13,
+    "gold_decisive": 70,
+    "id": "omni-18",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 71,
+        "cost": 3738,
+        "deleted_outside_support": 0,
+        "edits": 7,
+        "elapsed": 0.026802567000004274,
+        "feasible": true,
+        "lb": 3738,
+        "removed_correct": 3,
+        "tie_class_counts": [
+          13
+        ],
+        "tp": 48,
+        "transitions": 53248
+      },
+      "blocks_mip": {
+        "asserted": 71,
+        "cost": 3738,
+        "deleted_outside_support": 0,
+        "edits": 7,
+        "elapsed": 0.01184582800010503,
+        "feasible": true,
+        "lb": 3738,
+        "removed_correct": 3,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 48
+      },
+      "full_mip": {
+        "asserted": 71,
+        "cost": 3738,
+        "deleted_outside_support": 0,
+        "edits": 7,
+        "elapsed": 0.012016909000067244,
+        "feasible": true,
+        "lb": 3738,
+        "removed_correct": 3,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 48
+      },
+      "greedy": {
+        "asserted": 68,
+        "cost": 5231,
+        "deleted_outside_support": 0,
+        "edits": 10,
+        "elapsed": 0.0005092490000606631,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 5,
+        "tp": 46
+      },
+      "ihs": {
+        "asserted": 71,
+        "cost": 3738,
+        "deleted_outside_support": 0,
+        "edits": 7,
+        "elapsed": 0.0034426390000135143,
+        "feasible": true,
+        "lb": 3738,
+        "removed_correct": 3,
+        "tp": 48
+      },
+      "insertion": {
+        "asserted": 71,
+        "cost": 3738,
+        "deleted_outside_support": 0,
+        "edits": 7,
+        "elapsed": 0.0023316259998864552,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 3,
+        "tp": 48
+      },
+      "matched_mip": {
+        "asserted": 68,
+        "cost": 5111,
+        "deleted_outside_support": 0,
+        "edits": 10,
+        "elapsed": 0.006423199999971985,
+        "feasible": true,
+        "lb": 5111,
+        "removed_correct": 7,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 44
+      },
+      "primal_dual": {
+        "asserted": 71,
+        "cost": 3855,
+        "deleted_outside_support": 0,
+        "edits": 7,
+        "elapsed": 0.0011933539999517961,
+        "feasible": true,
+        "lb": 3386,
+        "removed_correct": 2,
+        "tp": 49
+      },
+      "raw": {
+        "asserted": 78,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.000102390000165542,
+        "feasible": false,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 51
+      }
+    },
+    "pairs": 78,
+    "strict_only_feasible": false,
+    "support": 78,
+    "wrong_in_support": 27
+  },
+  {
+    "block_edge_sizes": [
+      66
+    ],
+    "block_event_sizes": [
+      12
+    ],
+    "blocks": 1,
+    "coarse_scc": 66,
+    "corpus": "OmniTemp",
+    "correct_supported_feasible": true,
+    "decisive": 136,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 17,
+    "gold_decisive": 136,
+    "id": "omni-19",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 131,
+        "cost": 2932,
+        "deleted_outside_support": 0,
+        "edits": 5,
+        "elapsed": 0.012475854000058462,
+        "feasible": true,
+        "lb": 2932,
+        "removed_correct": 2,
+        "tie_class_counts": [
+          12
+        ],
+        "tp": 77,
+        "transitions": 24576
+      },
+      "blocks_mip": {
+        "asserted": 131,
+        "cost": 2932,
+        "deleted_outside_support": 0,
+        "edits": 5,
+        "elapsed": 0.006391141999984029,
+        "feasible": true,
+        "lb": 2932,
+        "removed_correct": 2,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 77
+      },
+      "full_mip": {
+        "asserted": 131,
+        "cost": 2932,
+        "deleted_outside_support": 0,
+        "edits": 5,
+        "elapsed": 0.010691812000004575,
+        "feasible": true,
+        "lb": 2932,
+        "removed_correct": 2,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 77
+      },
+      "greedy": {
+        "asserted": 128,
+        "cost": 4367,
+        "deleted_outside_support": 0,
+        "edits": 8,
+        "elapsed": 0.0007201079999958893,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 5,
+        "tp": 74
+      },
+      "ihs": {
+        "asserted": 131,
+        "cost": 2932,
+        "deleted_outside_support": 0,
+        "edits": 5,
+        "elapsed": 0.003865079999968657,
+        "feasible": true,
+        "lb": 2932,
+        "removed_correct": 2,
+        "tp": 77
+      },
+      "insertion": {
+        "asserted": 128,
+        "cost": 4367,
+        "deleted_outside_support": 0,
+        "edits": 8,
+        "elapsed": 0.005692956000075355,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 5,
+        "tp": 74
+      },
+      "matched_mip": {
+        "asserted": 128,
+        "cost": 4221,
+        "deleted_outside_support": 0,
+        "edits": 8,
+        "elapsed": 0.00972810500002197,
+        "feasible": true,
+        "lb": 4221,
+        "removed_correct": 3,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 76
+      },
+      "primal_dual": {
+        "asserted": 131,
+        "cost": 2983,
+        "deleted_outside_support": 0,
+        "edits": 5,
+        "elapsed": 0.001024254999947516,
+        "feasible": true,
+        "lb": 1841,
+        "removed_correct": 2,
+        "tp": 77
+      },
+      "raw": {
+        "asserted": 136,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 6.938199999240169e-05,
+        "feasible": false,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 79
+      }
+    },
+    "pairs": 136,
+    "strict_only_feasible": false,
+    "support": 66,
+    "wrong_in_support": 28
+  },
+  {
+    "block_edge_sizes": [
+      35,
+      6
+    ],
+    "block_event_sizes": [
+      9,
+      4
+    ],
+    "blocks": 2,
+    "coarse_scc": 41,
+    "corpus": "OmniTemp",
+    "correct_supported_feasible": true,
+    "decisive": 118,
+    "equal_decisive": 3,
+    "equal_in_support": 3,
+    "events": 16,
+    "gold_decisive": 104,
+    "id": "omni-20",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 112,
+        "cost": 2864,
+        "deleted_outside_support": 0,
+        "edits": 6,
+        "elapsed": 0.0018396329999177397,
+        "feasible": true,
+        "lb": 2864,
+        "removed_correct": 1,
+        "tie_class_counts": [
+          16,
+          4
+        ],
+        "tp": 52,
+        "transitions": 2944
+      },
+      "blocks_mip": {
+        "asserted": 112,
+        "cost": 2864,
+        "deleted_outside_support": 0,
+        "edits": 6,
+        "elapsed": 0.0054126749998886226,
+        "feasible": true,
+        "lb": 2864,
+        "removed_correct": 1,
+        "solver_calls": 2,
+        "statuses": [
+          "optimal",
+          "optimal"
+        ],
+        "tp": 52
+      },
+      "full_mip": {
+        "asserted": 112,
+        "cost": 2864,
+        "deleted_outside_support": 0,
+        "edits": 6,
+        "elapsed": 0.007851397999957044,
+        "feasible": true,
+        "lb": 2864,
+        "removed_correct": 1,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 52
+      },
+      "greedy": {
+        "asserted": 109,
+        "cost": 4086,
+        "deleted_outside_support": 0,
+        "edits": 9,
+        "elapsed": 0.0006644259999575297,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 4,
+        "tp": 49
+      },
+      "ihs": {
+        "asserted": 112,
+        "cost": 2864,
+        "deleted_outside_support": 0,
+        "edits": 6,
+        "elapsed": 0.0035100579998470494,
+        "feasible": true,
+        "lb": 2864,
+        "removed_correct": 1,
+        "tp": 52
+      },
+      "insertion": {
+        "asserted": 112,
+        "cost": 2864,
+        "deleted_outside_support": 0,
+        "edits": 6,
+        "elapsed": 0.003962322999996104,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 1,
+        "tp": 52
+      },
+      "matched_mip": {
+        "asserted": 109,
+        "cost": 4021,
+        "deleted_outside_support": 0,
+        "edits": 9,
+        "elapsed": 0.005020227000159139,
+        "feasible": true,
+        "lb": 4021,
+        "removed_correct": 3,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 50
+      },
+      "primal_dual": {
+        "asserted": 112,
+        "cost": 3159,
+        "deleted_outside_support": 0,
+        "edits": 6,
+        "elapsed": 0.0008717910000086704,
+        "feasible": true,
+        "lb": 2195,
+        "removed_correct": 2,
+        "tp": 51
+      },
+      "raw": {
+        "asserted": 118,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 1.2147999996159342e-05,
+        "feasible": false,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 53
+      }
+    },
+    "pairs": 120,
+    "strict_only_feasible": false,
+    "support": 41,
+    "wrong_in_support": 21
+  },
+  {
+    "block_edge_sizes": [
+      10
+    ],
+    "block_event_sizes": [
+      5
+    ],
+    "blocks": 1,
+    "coarse_scc": 10,
+    "corpus": "OmniTemp",
+    "correct_supported_feasible": true,
+    "decisive": 136,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 17,
+    "gold_decisive": 133,
+    "id": "omni-21",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 134,
+        "cost": 1097,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.000304047000099672,
+        "feasible": true,
+        "lb": 1097,
+        "removed_correct": 2,
+        "tie_class_counts": [
+          5
+        ],
+        "tp": 71,
+        "transitions": 80
+      },
+      "blocks_mip": {
+        "asserted": 134,
+        "cost": 1097,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.004357854000090811,
+        "feasible": true,
+        "lb": 1097,
+        "removed_correct": 2,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 71
+      },
+      "full_mip": {
+        "asserted": 134,
+        "cost": 1097,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.010164577000068675,
+        "feasible": true,
+        "lb": 1097,
+        "removed_correct": 2,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 71
+      },
+      "greedy": {
+        "asserted": 132,
+        "cost": 2090,
+        "deleted_outside_support": 0,
+        "edits": 4,
+        "elapsed": 0.0005622159999347787,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 4,
+        "tp": 69
+      },
+      "ihs": {
+        "asserted": 134,
+        "cost": 1097,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.0007524960001319414,
+        "feasible": true,
+        "lb": 1097,
+        "removed_correct": 2,
+        "tp": 71
+      },
+      "insertion": {
+        "asserted": 134,
+        "cost": 1097,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.005501564000041981,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 2,
+        "tp": 71
+      },
+      "matched_mip": {
+        "asserted": 132,
+        "cost": 2090,
+        "deleted_outside_support": 0,
+        "edits": 4,
+        "elapsed": 0.0016744399999879533,
+        "feasible": true,
+        "lb": 2090,
+        "removed_correct": 4,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 69
+      },
+      "primal_dual": {
+        "asserted": 134,
+        "cost": 1097,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.0006940099999610538,
+        "feasible": true,
+        "lb": 1097,
+        "removed_correct": 2,
+        "tp": 71
+      },
+      "raw": {
+        "asserted": 136,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 7.449899999301124e-05,
+        "feasible": false,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 73
+      }
+    },
+    "pairs": 136,
+    "strict_only_feasible": false,
+    "support": 10,
+    "wrong_in_support": 5
+  },
+  {
+    "block_edge_sizes": [
+      30
+    ],
+    "block_event_sizes": [
+      9
+    ],
+    "blocks": 1,
+    "coarse_scc": 30,
+    "corpus": "OmniTemp",
+    "correct_supported_feasible": true,
+    "decisive": 69,
+    "equal_decisive": 1,
+    "equal_in_support": 1,
+    "events": 14,
+    "gold_decisive": 84,
+    "id": "omni-22",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 66,
+        "cost": 1435,
+        "deleted_outside_support": 0,
+        "edits": 3,
+        "elapsed": 0.001351796000108152,
+        "feasible": true,
+        "lb": 1435,
+        "removed_correct": 2,
+        "tie_class_counts": [
+          10
+        ],
+        "tp": 29,
+        "transitions": 2432
+      },
+      "blocks_mip": {
+        "asserted": 66,
+        "cost": 1435,
+        "deleted_outside_support": 0,
+        "edits": 3,
+        "elapsed": 0.0037507109998387023,
+        "feasible": true,
+        "lb": 1435,
+        "removed_correct": 2,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 29
+      },
+      "full_mip": {
+        "asserted": 66,
+        "cost": 1435,
+        "deleted_outside_support": 0,
+        "edits": 3,
+        "elapsed": 0.004067627000040375,
+        "feasible": true,
+        "lb": 1435,
+        "removed_correct": 2,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 29
+      },
+      "greedy": {
+        "asserted": 63,
+        "cost": 2783,
+        "deleted_outside_support": 0,
+        "edits": 6,
+        "elapsed": 0.0004623390000233485,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 3,
+        "tp": 28
+      },
+      "ihs": {
+        "asserted": 66,
+        "cost": 1435,
+        "deleted_outside_support": 0,
+        "edits": 3,
+        "elapsed": 0.0009420940000381961,
+        "feasible": true,
+        "lb": 1435,
+        "removed_correct": 2,
+        "tp": 29
+      },
+      "insertion": {
+        "asserted": 66,
+        "cost": 1435,
+        "deleted_outside_support": 0,
+        "edits": 3,
+        "elapsed": 0.001656334000017523,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 2,
+        "tp": 29
+      },
+      "matched_mip": {
+        "asserted": 63,
+        "cost": 2696,
+        "deleted_outside_support": 0,
+        "edits": 6,
+        "elapsed": 0.003174615000034464,
+        "feasible": true,
+        "lb": 2696,
+        "removed_correct": 4,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 27
+      },
+      "primal_dual": {
+        "asserted": 66,
+        "cost": 1435,
+        "deleted_outside_support": 0,
+        "edits": 3,
+        "elapsed": 0.0006802699999752804,
+        "feasible": true,
+        "lb": 1006,
+        "removed_correct": 2,
+        "tp": 29
+      },
+      "raw": {
+        "asserted": 69,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 3.943799993066932e-05,
+        "feasible": false,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 31
+      }
+    },
+    "pairs": 91,
+    "strict_only_feasible": false,
+    "support": 30,
+    "wrong_in_support": 14
+  },
+  {
+    "block_edge_sizes": [],
+    "block_event_sizes": [],
+    "blocks": 0,
+    "coarse_scc": 0,
+    "corpus": "OmniTemp",
+    "correct_supported_feasible": true,
+    "decisive": 90,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 15,
+    "gold_decisive": 100,
+    "id": "omni-23",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 90,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00019503599992276577,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tie_class_counts": [],
+        "tp": 63,
+        "transitions": 0
+      },
+      "blocks_mip": {
+        "asserted": 90,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 9.578100002727297e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 63
+      },
+      "full_mip": {
+        "asserted": 90,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 9.636200002205442e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 63
+      },
+      "greedy": {
+        "asserted": 90,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.0001666949999616918,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 63
+      },
+      "ihs": {
+        "asserted": 90,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00023154000018621446,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 63
+      },
+      "insertion": {
+        "asserted": 90,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.0025836970000909787,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 63
+      },
+      "matched_mip": {
+        "asserted": 90,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00012184900015199673,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 63
+      },
+      "primal_dual": {
+        "asserted": 90,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00020815599987145106,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 63
+      },
+      "raw": {
+        "asserted": 90,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 8.625700002085068e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 63
+      }
+    },
+    "pairs": 105,
+    "strict_only_feasible": true,
+    "support": 0,
+    "wrong_in_support": 0
+  },
+  {
+    "block_edge_sizes": [
+      10
+    ],
+    "block_event_sizes": [
+      5
+    ],
+    "blocks": 1,
+    "coarse_scc": 10,
+    "corpus": "OmniTemp",
+    "correct_supported_feasible": true,
+    "decisive": 117,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 16,
+    "gold_decisive": 74,
+    "id": "omni-24",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 116,
+        "cost": 482,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0002619040001263784,
+        "feasible": true,
+        "lb": 482,
+        "removed_correct": 0,
+        "tie_class_counts": [
+          5
+        ],
+        "tp": 27,
+        "transitions": 80
+      },
+      "blocks_mip": {
+        "asserted": 116,
+        "cost": 482,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0015353159999449417,
+        "feasible": true,
+        "lb": 482,
+        "removed_correct": 0,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 27
+      },
+      "full_mip": {
+        "asserted": 116,
+        "cost": 482,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0020582950000971323,
+        "feasible": true,
+        "lb": 482,
+        "removed_correct": 0,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 27
+      },
+      "greedy": {
+        "asserted": 116,
+        "cost": 482,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0003252280000651808,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 27
+      },
+      "ihs": {
+        "asserted": 116,
+        "cost": 482,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0003969429999415297,
+        "feasible": true,
+        "lb": 482,
+        "removed_correct": 0,
+        "tp": 27
+      },
+      "insertion": {
+        "asserted": 116,
+        "cost": 482,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.004411483000012595,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 27
+      },
+      "matched_mip": {
+        "asserted": 116,
+        "cost": 482,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.001249076000021887,
+        "feasible": true,
+        "lb": 482,
+        "removed_correct": 0,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 27
+      },
+      "primal_dual": {
+        "asserted": 116,
+        "cost": 482,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.00038568700006180734,
+        "feasible": true,
+        "lb": 482,
+        "removed_correct": 0,
+        "tp": 27
+      },
+      "raw": {
+        "asserted": 117,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 6.041899996489519e-05,
+        "feasible": false,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 27
+      }
+    },
+    "pairs": 120,
+    "strict_only_feasible": false,
+    "support": 10,
+    "wrong_in_support": 7
+  },
+  {
+    "block_edge_sizes": [
+      15,
+      6
+    ],
+    "block_event_sizes": [
+      6,
+      4
+    ],
+    "blocks": 2,
+    "coarse_scc": 21,
+    "corpus": "OmniTemp",
+    "correct_supported_feasible": true,
+    "decisive": 120,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 16,
+    "gold_decisive": 107,
+    "id": "omni-25",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 116,
+        "cost": 1996,
+        "deleted_outside_support": 0,
+        "edits": 4,
+        "elapsed": 0.000393117999919923,
+        "feasible": true,
+        "lb": 1996,
+        "removed_correct": 2,
+        "tie_class_counts": [
+          6,
+          4
+        ],
+        "tp": 88,
+        "transitions": 224
+      },
+      "blocks_mip": {
+        "asserted": 116,
+        "cost": 1996,
+        "deleted_outside_support": 0,
+        "edits": 4,
+        "elapsed": 0.006154284000103871,
+        "feasible": true,
+        "lb": 1996,
+        "removed_correct": 2,
+        "solver_calls": 2,
+        "statuses": [
+          "optimal",
+          "optimal"
+        ],
+        "tp": 88
+      },
+      "full_mip": {
+        "asserted": 116,
+        "cost": 1996,
+        "deleted_outside_support": 0,
+        "edits": 4,
+        "elapsed": 0.005789737999975841,
+        "feasible": true,
+        "lb": 1996,
+        "removed_correct": 2,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 88
+      },
+      "greedy": {
+        "asserted": 116,
+        "cost": 1996,
+        "deleted_outside_support": 0,
+        "edits": 4,
+        "elapsed": 0.0004150300001128926,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 2,
+        "tp": 88
+      },
+      "ihs": {
+        "asserted": 116,
+        "cost": 1996,
+        "deleted_outside_support": 0,
+        "edits": 4,
+        "elapsed": 0.0010518860001411667,
+        "feasible": true,
+        "lb": 1996,
+        "removed_correct": 2,
+        "tp": 88
+      },
+      "insertion": {
+        "asserted": 116,
+        "cost": 1996,
+        "deleted_outside_support": 0,
+        "edits": 4,
+        "elapsed": 0.00421713700006876,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 2,
+        "tp": 88
+      },
+      "matched_mip": {
+        "asserted": 116,
+        "cost": 1996,
+        "deleted_outside_support": 0,
+        "edits": 4,
+        "elapsed": 0.004019796999955361,
+        "feasible": true,
+        "lb": 1996,
+        "removed_correct": 2,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 88
+      },
+      "primal_dual": {
+        "asserted": 116,
+        "cost": 1996,
+        "deleted_outside_support": 0,
+        "edits": 4,
+        "elapsed": 0.0010172050001528987,
+        "feasible": true,
+        "lb": 1996,
+        "removed_correct": 2,
+        "tp": 88
+      },
+      "raw": {
+        "asserted": 120,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 5.942699999650358e-05,
+        "feasible": false,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 90
+      }
+    },
+    "pairs": 120,
+    "strict_only_feasible": false,
+    "support": 21,
+    "wrong_in_support": 12
+  },
+  {
+    "block_edge_sizes": [
+      45
+    ],
+    "block_event_sizes": [
+      10
+    ],
+    "blocks": 1,
+    "coarse_scc": 45,
+    "corpus": "OmniTemp",
+    "correct_supported_feasible": true,
+    "decisive": 153,
+    "equal_decisive": 5,
+    "equal_in_support": 4,
+    "events": 18,
+    "gold_decisive": 136,
+    "id": "omni-26",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 151,
+        "cost": 1186,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.003653309000128502,
+        "feasible": true,
+        "lb": 1186,
+        "removed_correct": 1,
+        "tie_class_counts": [
+          18
+        ],
+        "tp": 80,
+        "transitions": 6592
+      },
+      "blocks_mip": {
+        "asserted": 151,
+        "cost": 1186,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.0045448689998011105,
+        "feasible": true,
+        "lb": 1186,
+        "removed_correct": 1,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 80
+      },
+      "full_mip": {
+        "asserted": 151,
+        "cost": 1186,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.007438582000077076,
+        "feasible": true,
+        "lb": 1186,
+        "removed_correct": 1,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 80
+      },
+      "greedy": {
+        "asserted": 149,
+        "cost": 2043,
+        "deleted_outside_support": 0,
+        "edits": 4,
+        "elapsed": 0.000620152000010421,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 3,
+        "tp": 78
+      },
+      "ihs": {
+        "asserted": 151,
+        "cost": 1186,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.0009367870000005496,
+        "feasible": true,
+        "lb": 1186,
+        "removed_correct": 1,
+        "tp": 80
+      },
+      "insertion": {
+        "asserted": 151,
+        "cost": 1186,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.00667433900002834,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 1,
+        "tp": 80
+      },
+      "matched_mip": {
+        "asserted": 149,
+        "cost": 2043,
+        "deleted_outside_support": 0,
+        "edits": 4,
+        "elapsed": 0.004926820000036969,
+        "feasible": true,
+        "lb": 2043,
+        "removed_correct": 3,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 78
+      },
+      "primal_dual": {
+        "asserted": 151,
+        "cost": 1186,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.0009049089999280113,
+        "feasible": true,
+        "lb": 1186,
+        "removed_correct": 1,
+        "tp": 80
+      },
+      "raw": {
+        "asserted": 153,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 2.0910999865009217e-05,
+        "feasible": false,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 81
+      }
+    },
+    "pairs": 153,
+    "strict_only_feasible": true,
+    "support": 45,
+    "wrong_in_support": 24
+  },
+  {
+    "block_edge_sizes": [
+      71
+    ],
+    "block_event_sizes": [
+      13
+    ],
+    "blocks": 1,
+    "coarse_scc": 71,
+    "corpus": "OmniTemp",
+    "correct_supported_feasible": true,
+    "decisive": 106,
+    "equal_decisive": 1,
+    "equal_in_support": 1,
+    "events": 16,
+    "gold_decisive": 107,
+    "id": "omni-27",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 99,
+        "cost": 3607,
+        "deleted_outside_support": 0,
+        "edits": 7,
+        "elapsed": 0.02862566500016328,
+        "feasible": true,
+        "lb": 3607,
+        "removed_correct": 5,
+        "tie_class_counts": [
+          14
+        ],
+        "tp": 52,
+        "transitions": 55296
+      },
+      "blocks_mip": {
+        "asserted": 99,
+        "cost": 3607,
+        "deleted_outside_support": 0,
+        "edits": 7,
+        "elapsed": 0.019491423000090435,
+        "feasible": true,
+        "lb": 3607,
+        "removed_correct": 5,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 52
+      },
+      "full_mip": {
+        "asserted": 99,
+        "cost": 3607,
+        "deleted_outside_support": 0,
+        "edits": 7,
+        "elapsed": 0.01621324600000662,
+        "feasible": true,
+        "lb": 3607,
+        "removed_correct": 5,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 52
+      },
+      "greedy": {
+        "asserted": 95,
+        "cost": 5195,
+        "deleted_outside_support": 0,
+        "edits": 11,
+        "elapsed": 0.0007055559999571415,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 6,
+        "tp": 51
+      },
+      "ihs": {
+        "asserted": 99,
+        "cost": 3607,
+        "deleted_outside_support": 0,
+        "edits": 7,
+        "elapsed": 0.006947320000108448,
+        "feasible": true,
+        "lb": 3607,
+        "removed_correct": 5,
+        "tp": 52
+      },
+      "insertion": {
+        "asserted": 97,
+        "cost": 4355,
+        "deleted_outside_support": 0,
+        "edits": 9,
+        "elapsed": 0.0033187269998506963,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 6,
+        "tp": 51
+      },
+      "matched_mip": {
+        "asserted": 95,
+        "cost": 4934,
+        "deleted_outside_support": 0,
+        "edits": 11,
+        "elapsed": 0.005144519999930708,
+        "feasible": true,
+        "lb": 4934,
+        "removed_correct": 4,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 53
+      },
+      "primal_dual": {
+        "asserted": 98,
+        "cost": 3874,
+        "deleted_outside_support": 0,
+        "edits": 8,
+        "elapsed": 0.001176659000066138,
+        "feasible": true,
+        "lb": 1773,
+        "removed_correct": 4,
+        "tp": 53
+      },
+      "raw": {
+        "asserted": 106,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 5.336899994290434e-05,
+        "feasible": false,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 57
+      }
+    },
+    "pairs": 120,
+    "strict_only_feasible": false,
+    "support": 71,
+    "wrong_in_support": 24
+  },
+  {
+    "block_edge_sizes": [
+      28
+    ],
+    "block_event_sizes": [
+      8
+    ],
+    "blocks": 1,
+    "coarse_scc": 28,
+    "corpus": "OmniTemp",
+    "correct_supported_feasible": true,
+    "decisive": 105,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 15,
+    "gold_decisive": 66,
+    "id": "omni-28",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 101,
+        "cost": 1998,
+        "deleted_outside_support": 0,
+        "edits": 4,
+        "elapsed": 0.0006526489999032492,
+        "feasible": true,
+        "lb": 1998,
+        "removed_correct": 1,
+        "tie_class_counts": [
+          8
+        ],
+        "tp": 41,
+        "transitions": 1024
+      },
+      "blocks_mip": {
+        "asserted": 101,
+        "cost": 1998,
+        "deleted_outside_support": 0,
+        "edits": 4,
+        "elapsed": 0.005770339000036984,
+        "feasible": true,
+        "lb": 1998,
+        "removed_correct": 1,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 41
+      },
+      "full_mip": {
+        "asserted": 101,
+        "cost": 1998,
+        "deleted_outside_support": 0,
+        "edits": 4,
+        "elapsed": 0.00874175700005253,
+        "feasible": true,
+        "lb": 1998,
+        "removed_correct": 1,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 41
+      },
+      "greedy": {
+        "asserted": 96,
+        "cost": 4038,
+        "deleted_outside_support": 0,
+        "edits": 9,
+        "elapsed": 0.0006403809998118959,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 2,
+        "tp": 40
+      },
+      "ihs": {
+        "asserted": 101,
+        "cost": 1998,
+        "deleted_outside_support": 0,
+        "edits": 4,
+        "elapsed": 0.0015522809999310994,
+        "feasible": true,
+        "lb": 1998,
+        "removed_correct": 1,
+        "tp": 41
+      },
+      "insertion": {
+        "asserted": 96,
+        "cost": 4038,
+        "deleted_outside_support": 0,
+        "edits": 9,
+        "elapsed": 0.003237918999957401,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 2,
+        "tp": 40
+      },
+      "matched_mip": {
+        "asserted": 96,
+        "cost": 4012,
+        "deleted_outside_support": 0,
+        "edits": 9,
+        "elapsed": 0.0038027079999665148,
+        "feasible": true,
+        "lb": 4012,
+        "removed_correct": 4,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 38
+      },
+      "primal_dual": {
+        "asserted": 101,
+        "cost": 2083,
+        "deleted_outside_support": 0,
+        "edits": 4,
+        "elapsed": 0.0009155560001090635,
+        "feasible": true,
+        "lb": 1528,
+        "removed_correct": 2,
+        "tp": 40
+      },
+      "raw": {
+        "asserted": 105,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 5.3908999916529865e-05,
+        "feasible": false,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 42
+      }
+    },
+    "pairs": 105,
+    "strict_only_feasible": false,
+    "support": 28,
+    "wrong_in_support": 23
+  },
+  {
+    "block_edge_sizes": [
+      28,
+      3
+    ],
+    "block_event_sizes": [
+      8,
+      3
+    ],
+    "blocks": 2,
+    "coarse_scc": 31,
+    "corpus": "OmniTemp",
+    "correct_supported_feasible": true,
+    "decisive": 153,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 18,
+    "gold_decisive": 143,
+    "id": "omni-29",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 150,
+        "cost": 1506,
+        "deleted_outside_support": 0,
+        "edits": 3,
+        "elapsed": 0.0007552199999736331,
+        "feasible": true,
+        "lb": 1506,
+        "removed_correct": 0,
+        "tie_class_counts": [
+          8,
+          3
+        ],
+        "tp": 98,
+        "transitions": 1036
+      },
+      "blocks_mip": {
+        "asserted": 150,
+        "cost": 1506,
+        "deleted_outside_support": 0,
+        "edits": 3,
+        "elapsed": 0.00459852799986038,
+        "feasible": true,
+        "lb": 1506,
+        "removed_correct": 0,
+        "solver_calls": 2,
+        "statuses": [
+          "optimal",
+          "optimal"
+        ],
+        "tp": 98
+      },
+      "full_mip": {
+        "asserted": 150,
+        "cost": 1506,
+        "deleted_outside_support": 0,
+        "edits": 3,
+        "elapsed": 0.0121877910000876,
+        "feasible": true,
+        "lb": 1506,
+        "removed_correct": 0,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 98
+      },
+      "greedy": {
+        "asserted": 148,
+        "cost": 2412,
+        "deleted_outside_support": 0,
+        "edits": 5,
+        "elapsed": 0.0006033360000401444,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 2,
+        "tp": 96
+      },
+      "ihs": {
+        "asserted": 150,
+        "cost": 1506,
+        "deleted_outside_support": 0,
+        "edits": 3,
+        "elapsed": 0.0014054050000140705,
+        "feasible": true,
+        "lb": 1506,
+        "removed_correct": 0,
+        "tp": 98
+      },
+      "insertion": {
+        "asserted": 149,
+        "cost": 1977,
+        "deleted_outside_support": 0,
+        "edits": 4,
+        "elapsed": 0.007140293000020392,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 2,
+        "tp": 96
+      },
+      "matched_mip": {
+        "asserted": 148,
+        "cost": 2412,
+        "deleted_outside_support": 0,
+        "edits": 5,
+        "elapsed": 0.004006608000054257,
+        "feasible": true,
+        "lb": 2412,
+        "removed_correct": 2,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 96
+      },
+      "primal_dual": {
+        "asserted": 150,
+        "cost": 1506,
+        "deleted_outside_support": 0,
+        "edits": 3,
+        "elapsed": 0.0010196480000104202,
+        "feasible": true,
+        "lb": 1297,
+        "removed_correct": 0,
+        "tp": 98
+      },
+      "raw": {
+        "asserted": 153,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 7.028300001366006e-05,
+        "feasible": false,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 98
+      }
+    },
+    "pairs": 153,
+    "strict_only_feasible": false,
+    "support": 31,
+    "wrong_in_support": 14
+  },
+  {
+    "block_edge_sizes": [
+      19
+    ],
+    "block_event_sizes": [
+      7
+    ],
+    "blocks": 1,
+    "coarse_scc": 19,
+    "corpus": "OmniTemp",
+    "correct_supported_feasible": true,
+    "decisive": 129,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 17,
+    "gold_decisive": 128,
+    "id": "omni-30",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 127,
+        "cost": 1206,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.0005316809999840189,
+        "feasible": true,
+        "lb": 1206,
+        "removed_correct": 1,
+        "tie_class_counts": [
+          7
+        ],
+        "tp": 75,
+        "transitions": 448
+      },
+      "blocks_mip": {
+        "asserted": 127,
+        "cost": 1206,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.003913820999969175,
+        "feasible": true,
+        "lb": 1206,
+        "removed_correct": 1,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 75
+      },
+      "full_mip": {
+        "asserted": 127,
+        "cost": 1206,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.007309381000141002,
+        "feasible": true,
+        "lb": 1206,
+        "removed_correct": 1,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 75
+      },
+      "greedy": {
+        "asserted": 123,
+        "cost": 3156,
+        "deleted_outside_support": 0,
+        "edits": 6,
+        "elapsed": 0.000601773999960642,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 1,
+        "tp": 75
+      },
+      "ihs": {
+        "asserted": 127,
+        "cost": 1206,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.000995543000044563,
+        "feasible": true,
+        "lb": 1206,
+        "removed_correct": 1,
+        "tp": 75
+      },
+      "insertion": {
+        "asserted": 126,
+        "cost": 1715,
+        "deleted_outside_support": 0,
+        "edits": 3,
+        "elapsed": 0.005266780000056315,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 76
+      },
+      "matched_mip": {
+        "asserted": 123,
+        "cost": 3061,
+        "deleted_outside_support": 0,
+        "edits": 6,
+        "elapsed": 0.005105963999994856,
+        "feasible": true,
+        "lb": 3061,
+        "removed_correct": 4,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 72
+      },
+      "primal_dual": {
+        "asserted": 127,
+        "cost": 1206,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.0008671939999658207,
+        "feasible": true,
+        "lb": 1206,
+        "removed_correct": 1,
+        "tp": 75
+      },
+      "raw": {
+        "asserted": 129,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 6.519599992316216e-05,
+        "feasible": false,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 76
+      }
+    },
+    "pairs": 136,
+    "strict_only_feasible": false,
+    "support": 19,
+    "wrong_in_support": 7
+  },
+  {
+    "block_edge_sizes": [],
+    "block_event_sizes": [],
+    "blocks": 0,
+    "coarse_scc": 0,
+    "corpus": "TCR",
+    "correct_supported_feasible": true,
+    "decisive": 141,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 47,
+    "gold_decisive": 146,
+    "id": "tcr-2010.01.01.iran.moussavi",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 141,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00023952199990162626,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tie_class_counts": [],
+        "tp": 116,
+        "transitions": 0
+      },
+      "blocks_mip": {
+        "asserted": 141,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00016670499985593779,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 116
+      },
+      "full_mip": {
+        "asserted": 141,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00025672800006759644,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 116
+      },
+      "greedy": {
+        "asserted": 141,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00031845800003793556,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 116
+      },
+      "ihs": {
+        "asserted": 141,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.0003850460000194289,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 116
+      },
+      "insertion": {
+        "asserted": 141,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.007635191000190389,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 116
+      },
+      "matched_mip": {
+        "asserted": 141,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00016347099995073222,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 116
+      },
+      "primal_dual": {
+        "asserted": 141,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00031333999982052774,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 116
+      },
+      "raw": {
+        "asserted": 141,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 8.84099999893806e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 116
+      }
+    },
+    "pairs": 146,
+    "strict_only_feasible": true,
+    "support": 0,
+    "wrong_in_support": 0
+  },
+  {
+    "block_edge_sizes": [],
+    "block_event_sizes": [],
+    "blocks": 0,
+    "coarse_scc": 0,
+    "corpus": "TCR",
+    "correct_supported_feasible": true,
+    "decisive": 80,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 30,
+    "gold_decisive": 80,
+    "id": "tcr-2010.01.02.pakistan.attacks",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 80,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00014308999993772886,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tie_class_counts": [],
+        "tp": 69,
+        "transitions": 0
+      },
+      "blocks_mip": {
+        "asserted": 80,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00010105799992743414,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 69
+      },
+      "full_mip": {
+        "asserted": 80,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00013153300005797064,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 69
+      },
+      "greedy": {
+        "asserted": 80,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00021029999993515958,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 69
+      },
+      "ihs": {
+        "asserted": 80,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00023334299999078212,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 69
+      },
+      "insertion": {
+        "asserted": 80,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.0024796039999728237,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 69
+      },
+      "matched_mip": {
+        "asserted": 80,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00010197000005973678,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 69
+      },
+      "primal_dual": {
+        "asserted": 80,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00018054600013783784,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 69
+      },
+      "raw": {
+        "asserted": 80,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 4.975299998477567e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 69
+      }
+    },
+    "pairs": 80,
+    "strict_only_feasible": true,
+    "support": 0,
+    "wrong_in_support": 0
+  },
+  {
+    "block_edge_sizes": [],
+    "block_event_sizes": [],
+    "blocks": 0,
+    "coarse_scc": 0,
+    "corpus": "TCR",
+    "correct_supported_feasible": true,
+    "decisive": 33,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 20,
+    "gold_decisive": 35,
+    "id": "tcr-2010.01.03.japan.jal.airlines.ft",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 33,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 7.21860001249297e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tie_class_counts": [],
+        "tp": 25,
+        "transitions": 0
+      },
+      "blocks_mip": {
+        "asserted": 33,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 4.596799999490031e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 25
+      },
+      "full_mip": {
+        "asserted": 33,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 4.6999000005598646e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 25
+      },
+      "greedy": {
+        "asserted": 33,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 8.534600010534632e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 25
+      },
+      "ihs": {
+        "asserted": 33,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00011916500011466269,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 25
+      },
+      "insertion": {
+        "asserted": 33,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.0006021849999342521,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 25
+      },
+      "matched_mip": {
+        "asserted": 33,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 4.4985999920754693e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 25
+      },
+      "primal_dual": {
+        "asserted": 33,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 9.270599980482075e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 25
+      },
+      "raw": {
+        "asserted": 33,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 2.5046000018846826e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 25
+      }
+    },
+    "pairs": 35,
+    "strict_only_feasible": true,
+    "support": 0,
+    "wrong_in_support": 0
+  },
+  {
+    "block_edge_sizes": [
+      17
+    ],
+    "block_event_sizes": [
+      8
+    ],
+    "blocks": 1,
+    "coarse_scc": 17,
+    "corpus": "TCR",
+    "correct_supported_feasible": true,
+    "decisive": 55,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 22,
+    "gold_decisive": 56,
+    "id": "tcr-2010.01.06.tennis.qatar.federer.nadal",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 53,
+        "cost": 892,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.0005903569999645697,
+        "feasible": true,
+        "lb": 892,
+        "removed_correct": 0,
+        "tie_class_counts": [
+          8
+        ],
+        "tp": 42,
+        "transitions": 1024
+      },
+      "blocks_mip": {
+        "asserted": 53,
+        "cost": 892,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.0027361410000139585,
+        "feasible": true,
+        "lb": 892,
+        "removed_correct": 0,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 42
+      },
+      "full_mip": {
+        "asserted": 53,
+        "cost": 892,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.004021969999939756,
+        "feasible": true,
+        "lb": 892,
+        "removed_correct": 0,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 42
+      },
+      "greedy": {
+        "asserted": 53,
+        "cost": 892,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.0001901489999909245,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 42
+      },
+      "ihs": {
+        "asserted": 53,
+        "cost": 892,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.0004528859999481938,
+        "feasible": true,
+        "lb": 892,
+        "removed_correct": 0,
+        "tp": 42
+      },
+      "insertion": {
+        "asserted": 53,
+        "cost": 892,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.0012431059999471472,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 42
+      },
+      "matched_mip": {
+        "asserted": 53,
+        "cost": 892,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.001327880999951958,
+        "feasible": true,
+        "lb": 892,
+        "removed_correct": 0,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 42
+      },
+      "primal_dual": {
+        "asserted": 53,
+        "cost": 892,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.0002567569999882835,
+        "feasible": true,
+        "lb": 505,
+        "removed_correct": 0,
+        "tp": 42
+      },
+      "raw": {
+        "asserted": 55,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 3.162699999847973e-05,
+        "feasible": false,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 42
+      }
+    },
+    "pairs": 56,
+    "strict_only_feasible": false,
+    "support": 17,
+    "wrong_in_support": 6
+  },
+  {
+    "block_edge_sizes": [],
+    "block_event_sizes": [],
+    "blocks": 0,
+    "coarse_scc": 0,
+    "corpus": "TCR",
+    "correct_supported_feasible": true,
+    "decisive": 89,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 42,
+    "gold_decisive": 96,
+    "id": "tcr-2010.01.07.water.justice",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 89,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00020080500007679802,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tie_class_counts": [],
+        "tp": 65,
+        "transitions": 0
+      },
+      "blocks_mip": {
+        "asserted": 89,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00011548899988156336,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 65
+      },
+      "full_mip": {
+        "asserted": 89,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00011707200019372976,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 65
+      },
+      "greedy": {
+        "asserted": 89,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.0002457909999975527,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 65
+      },
+      "ihs": {
+        "asserted": 89,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00032644899988554243,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 65
+      },
+      "insertion": {
+        "asserted": 89,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.0032176879999497032,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 65
+      },
+      "matched_mip": {
+        "asserted": 89,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00011618100006671739,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 65
+      },
+      "primal_dual": {
+        "asserted": 89,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00021177099984015513,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 65
+      },
+      "raw": {
+        "asserted": 89,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 6.917199993949907e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 65
+      }
+    },
+    "pairs": 96,
+    "strict_only_feasible": true,
+    "support": 0,
+    "wrong_in_support": 0
+  },
+  {
+    "block_edge_sizes": [],
+    "block_event_sizes": [],
+    "blocks": 0,
+    "coarse_scc": 0,
+    "corpus": "TCR",
+    "correct_supported_feasible": true,
+    "decisive": 98,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 54,
+    "gold_decisive": 99,
+    "id": "tcr-2010.01.07.winter.weather",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 98,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00021093999998811341,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tie_class_counts": [],
+        "tp": 73,
+        "transitions": 0
+      },
+      "blocks_mip": {
+        "asserted": 98,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00012988999992558092,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 73
+      },
+      "full_mip": {
+        "asserted": 98,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00013329600005818065,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 73
+      },
+      "greedy": {
+        "asserted": 98,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00025966099997276615,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 73
+      },
+      "ihs": {
+        "asserted": 98,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.0003119179998520849,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 73
+      },
+      "insertion": {
+        "asserted": 98,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.004243905999828712,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 73
+      },
+      "matched_mip": {
+        "asserted": 98,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.0001320540000051551,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 73
+      },
+      "primal_dual": {
+        "asserted": 98,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00024067399999694317,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 73
+      },
+      "raw": {
+        "asserted": 98,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 6.752900003448303e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 73
+      }
+    },
+    "pairs": 99,
+    "strict_only_feasible": true,
+    "support": 0,
+    "wrong_in_support": 0
+  },
+  {
+    "block_edge_sizes": [
+      3
+    ],
+    "block_event_sizes": [
+      3
+    ],
+    "blocks": 1,
+    "coarse_scc": 3,
+    "corpus": "TCR",
+    "correct_supported_feasible": true,
+    "decisive": 78,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 35,
+    "gold_decisive": 79,
+    "id": "tcr-2010.01.08.facebook.bra.color",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 77,
+        "cost": 343,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.00018928800000139745,
+        "feasible": true,
+        "lb": 343,
+        "removed_correct": 0,
+        "tie_class_counts": [
+          3
+        ],
+        "tp": 62,
+        "transitions": 12
+      },
+      "blocks_mip": {
+        "asserted": 77,
+        "cost": 343,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0013344510000479204,
+        "feasible": true,
+        "lb": 343,
+        "removed_correct": 0,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 62
+      },
+      "full_mip": {
+        "asserted": 77,
+        "cost": 343,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.001975994000076753,
+        "feasible": true,
+        "lb": 343,
+        "removed_correct": 0,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 62
+      },
+      "greedy": {
+        "asserted": 77,
+        "cost": 343,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.00022519100002682535,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 62
+      },
+      "ihs": {
+        "asserted": 77,
+        "cost": 343,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0003605999997944309,
+        "feasible": true,
+        "lb": 343,
+        "removed_correct": 0,
+        "tp": 62
+      },
+      "insertion": {
+        "asserted": 77,
+        "cost": 343,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.002534575000026962,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 62
+      },
+      "matched_mip": {
+        "asserted": 77,
+        "cost": 343,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0011794040001404937,
+        "feasible": true,
+        "lb": 343,
+        "removed_correct": 0,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 62
+      },
+      "primal_dual": {
+        "asserted": 77,
+        "cost": 343,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.00029467300009855535,
+        "feasible": true,
+        "lb": 343,
+        "removed_correct": 0,
+        "tp": 62
+      },
+      "raw": {
+        "asserted": 78,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 5.2086999858147465e-05,
+        "feasible": false,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 62
+      }
+    },
+    "pairs": 79,
+    "strict_only_feasible": false,
+    "support": 3,
+    "wrong_in_support": 2
+  },
+  {
+    "block_edge_sizes": [
+      12
+    ],
+    "block_event_sizes": [
+      6
+    ],
+    "blocks": 1,
+    "coarse_scc": 12,
+    "corpus": "TCR",
+    "correct_supported_feasible": true,
+    "decisive": 271,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 109,
+    "gold_decisive": 277,
+    "id": "tcr-2010.01.12.haiti.earthquake",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 269,
+        "cost": 816,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.000661702000115838,
+        "feasible": true,
+        "lb": 816,
+        "removed_correct": 1,
+        "tie_class_counts": [
+          6
+        ],
+        "tp": 234,
+        "transitions": 192
+      },
+      "blocks_mip": {
+        "asserted": 269,
+        "cost": 816,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.004276744999970106,
+        "feasible": true,
+        "lb": 816,
+        "removed_correct": 1,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 234
+      },
+      "full_mip": {
+        "asserted": 269,
+        "cost": 816,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.015196501999980683,
+        "feasible": true,
+        "lb": 816,
+        "removed_correct": 1,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 234
+      },
+      "greedy": {
+        "asserted": 268,
+        "cost": 1314,
+        "deleted_outside_support": 0,
+        "edits": 3,
+        "elapsed": 0.001332638000121733,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 1,
+        "tp": 234
+      },
+      "ihs": {
+        "asserted": 269,
+        "cost": 816,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.0021826180000061868,
+        "feasible": true,
+        "lb": 816,
+        "removed_correct": 1,
+        "tp": 234
+      },
+      "insertion": {
+        "asserted": 269,
+        "cost": 816,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.028287690000070143,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 1,
+        "tp": 234
+      },
+      "matched_mip": {
+        "asserted": 268,
+        "cost": 1143,
+        "deleted_outside_support": 0,
+        "edits": 3,
+        "elapsed": 0.0025144349999663973,
+        "feasible": true,
+        "lb": 1143,
+        "removed_correct": 1,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 234
+      },
+      "primal_dual": {
+        "asserted": 269,
+        "cost": 826,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.0017548890000398387,
+        "feasible": true,
+        "lb": 499,
+        "removed_correct": 0,
+        "tp": 235
+      },
+      "raw": {
+        "asserted": 271,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00022686300007990212,
+        "feasible": false,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 235
+      }
+    },
+    "pairs": 277,
+    "strict_only_feasible": false,
+    "support": 12,
+    "wrong_in_support": 4
+  },
+  {
+    "block_edge_sizes": [
+      8
+    ],
+    "block_event_sizes": [
+      5
+    ],
+    "blocks": 1,
+    "coarse_scc": 8,
+    "corpus": "TCR",
+    "correct_supported_feasible": true,
+    "decisive": 178,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 70,
+    "gold_decisive": 183,
+    "id": "tcr-2010.01.12.turkey.israel",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 177,
+        "cost": 403,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.00047020100009831367,
+        "feasible": true,
+        "lb": 403,
+        "removed_correct": 0,
+        "tie_class_counts": [
+          5
+        ],
+        "tp": 139,
+        "transitions": 80
+      },
+      "blocks_mip": {
+        "asserted": 177,
+        "cost": 403,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0015232180001021334,
+        "feasible": true,
+        "lb": 403,
+        "removed_correct": 0,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 139
+      },
+      "full_mip": {
+        "asserted": 177,
+        "cost": 403,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0048407330000372895,
+        "feasible": true,
+        "lb": 403,
+        "removed_correct": 0,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 139
+      },
+      "greedy": {
+        "asserted": 176,
+        "cost": 734,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.0007811779998974089,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 139
+      },
+      "ihs": {
+        "asserted": 177,
+        "cost": 403,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0010044159998869873,
+        "feasible": true,
+        "lb": 403,
+        "removed_correct": 0,
+        "tp": 139
+      },
+      "insertion": {
+        "asserted": 177,
+        "cost": 403,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.012448143000028722,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 139
+      },
+      "matched_mip": {
+        "asserted": 176,
+        "cost": 734,
+        "deleted_outside_support": 0,
+        "edits": 2,
+        "elapsed": 0.0017463060000864061,
+        "feasible": true,
+        "lb": 734,
+        "removed_correct": 0,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 139
+      },
+      "primal_dual": {
+        "asserted": 177,
+        "cost": 403,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0008901580001747789,
+        "feasible": true,
+        "lb": 403,
+        "removed_correct": 0,
+        "tp": 139
+      },
+      "raw": {
+        "asserted": 178,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00011729200014087837,
+        "feasible": false,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 139
+      }
+    },
+    "pairs": 183,
+    "strict_only_feasible": false,
+    "support": 8,
+    "wrong_in_support": 5
+  },
+  {
+    "block_edge_sizes": [],
+    "block_event_sizes": [],
+    "blocks": 0,
+    "coarse_scc": 0,
+    "corpus": "TCR",
+    "correct_supported_feasible": true,
+    "decisive": 104,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 40,
+    "gold_decisive": 105,
+    "id": "tcr-2010.01.12.uk.islamist.group.ban",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 104,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00020312800006649923,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tie_class_counts": [],
+        "tp": 78,
+        "transitions": 0
+      },
+      "blocks_mip": {
+        "asserted": 104,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00013488800004779478,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 78
+      },
+      "full_mip": {
+        "asserted": 104,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00013037100006840774,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 78
+      },
+      "greedy": {
+        "asserted": 104,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.0002483450000454468,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 78
+      },
+      "ihs": {
+        "asserted": 104,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.0003086029998939921,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 78
+      },
+      "insertion": {
+        "asserted": 104,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.004269324000006236,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 78
+      },
+      "matched_mip": {
+        "asserted": 104,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.0001266260001102637,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 78
+      },
+      "primal_dual": {
+        "asserted": 104,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00023482500000682194,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 78
+      },
+      "raw": {
+        "asserted": 104,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 6.947199995011033e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 78
+      }
+    },
+    "pairs": 105,
+    "strict_only_feasible": true,
+    "support": 0,
+    "wrong_in_support": 0
+  },
+  {
+    "block_edge_sizes": [
+      3
+    ],
+    "block_event_sizes": [
+      3
+    ],
+    "blocks": 1,
+    "coarse_scc": 3,
+    "corpus": "TCR",
+    "correct_supported_feasible": true,
+    "decisive": 171,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 61,
+    "gold_decisive": 175,
+    "id": "tcr-2010.01.13.google.china.exit",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 170,
+        "cost": 355,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.00036372399995343585,
+        "feasible": true,
+        "lb": 355,
+        "removed_correct": 1,
+        "tie_class_counts": [
+          3
+        ],
+        "tp": 142,
+        "transitions": 12
+      },
+      "blocks_mip": {
+        "asserted": 170,
+        "cost": 355,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0016109780001443141,
+        "feasible": true,
+        "lb": 355,
+        "removed_correct": 1,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 142
+      },
+      "full_mip": {
+        "asserted": 170,
+        "cost": 355,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.002675312000064878,
+        "feasible": true,
+        "lb": 355,
+        "removed_correct": 1,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 142
+      },
+      "greedy": {
+        "asserted": 170,
+        "cost": 355,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0004629810000551515,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 1,
+        "tp": 142
+      },
+      "ihs": {
+        "asserted": 170,
+        "cost": 355,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0007179350000114937,
+        "feasible": true,
+        "lb": 355,
+        "removed_correct": 1,
+        "tp": 142
+      },
+      "insertion": {
+        "asserted": 170,
+        "cost": 355,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.011010380000016085,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 1,
+        "tp": 142
+      },
+      "matched_mip": {
+        "asserted": 170,
+        "cost": 355,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0016080930001862725,
+        "feasible": true,
+        "lb": 355,
+        "removed_correct": 1,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 142
+      },
+      "primal_dual": {
+        "asserted": 170,
+        "cost": 355,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0006059709999135521,
+        "feasible": true,
+        "lb": 355,
+        "removed_correct": 1,
+        "tp": 142
+      },
+      "raw": {
+        "asserted": 171,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00022164599999996426,
+        "feasible": false,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 143
+      }
+    },
+    "pairs": 175,
+    "strict_only_feasible": false,
+    "support": 3,
+    "wrong_in_support": 1
+  },
+  {
+    "block_edge_sizes": [],
+    "block_event_sizes": [],
+    "blocks": 0,
+    "coarse_scc": 0,
+    "corpus": "TCR",
+    "correct_supported_feasible": true,
+    "decisive": 69,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 34,
+    "gold_decisive": 69,
+    "id": "tcr-2010.01.13.haiti.un.mission",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 69,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00013693100004275038,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tie_class_counts": [],
+        "tp": 63,
+        "transitions": 0
+      },
+      "blocks_mip": {
+        "asserted": 69,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 9.29370000903873e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 63
+      },
+      "full_mip": {
+        "asserted": 69,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 9.063299989975349e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 63
+      },
+      "greedy": {
+        "asserted": 69,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.0001680670000041573,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 63
+      },
+      "ihs": {
+        "asserted": 69,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00022601199998462107,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 63
+      },
+      "insertion": {
+        "asserted": 69,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.002634832000012466,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 63
+      },
+      "matched_mip": {
+        "asserted": 69,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00013757199985775515,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 63
+      },
+      "primal_dual": {
+        "asserted": 69,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00017802200000005541,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 63
+      },
+      "raw": {
+        "asserted": 69,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 4.817099988940754e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 63
+      }
+    },
+    "pairs": 69,
+    "strict_only_feasible": true,
+    "support": 0,
+    "wrong_in_support": 0
+  },
+  {
+    "block_edge_sizes": [],
+    "block_event_sizes": [],
+    "blocks": 0,
+    "coarse_scc": 0,
+    "corpus": "TCR",
+    "correct_supported_feasible": true,
+    "decisive": 180,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 58,
+    "gold_decisive": 180,
+    "id": "tcr-2010.01.13.mexico.human.traffic.drug",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 180,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.0003205309999430028,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tie_class_counts": [],
+        "tp": 130,
+        "transitions": 0
+      },
+      "blocks_mip": {
+        "asserted": 180,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00020821599991904804,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 130
+      },
+      "full_mip": {
+        "asserted": 180,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.0002058019999822136,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 130
+      },
+      "greedy": {
+        "asserted": 180,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.0003404100000352628,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 130
+      },
+      "ihs": {
+        "asserted": 180,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00048521300004722434,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 130
+      },
+      "insertion": {
+        "asserted": 180,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.012955908999856547,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 130
+      },
+      "matched_mip": {
+        "asserted": 180,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00020610299998224946,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 130
+      },
+      "primal_dual": {
+        "asserted": 180,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.0004120959999909246,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 130
+      },
+      "raw": {
+        "asserted": 180,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00010730799999691953,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 130
+      }
+    },
+    "pairs": 180,
+    "strict_only_feasible": true,
+    "support": 0,
+    "wrong_in_support": 0
+  },
+  {
+    "block_edge_sizes": [
+      3
+    ],
+    "block_event_sizes": [
+      3
+    ],
+    "blocks": 1,
+    "coarse_scc": 3,
+    "corpus": "TCR",
+    "correct_supported_feasible": true,
+    "decisive": 35,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 22,
+    "gold_decisive": 35,
+    "id": "tcr-2010.01.18.sherlock.holmes.tourism.london",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 34,
+        "cost": 363,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.00013393699987318541,
+        "feasible": true,
+        "lb": 363,
+        "removed_correct": 1,
+        "tie_class_counts": [
+          3
+        ],
+        "tp": 30,
+        "transitions": 12
+      },
+      "blocks_mip": {
+        "asserted": 34,
+        "cost": 363,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.00171071399995526,
+        "feasible": true,
+        "lb": 363,
+        "removed_correct": 1,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 30
+      },
+      "full_mip": {
+        "asserted": 34,
+        "cost": 363,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0014532860000144865,
+        "feasible": true,
+        "lb": 363,
+        "removed_correct": 1,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 30
+      },
+      "greedy": {
+        "asserted": 34,
+        "cost": 363,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0001270269999622542,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 1,
+        "tp": 30
+      },
+      "ihs": {
+        "asserted": 34,
+        "cost": 363,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.000172613999893656,
+        "feasible": true,
+        "lb": 363,
+        "removed_correct": 1,
+        "tp": 30
+      },
+      "insertion": {
+        "asserted": 34,
+        "cost": 363,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0006071919999612874,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 1,
+        "tp": 30
+      },
+      "matched_mip": {
+        "asserted": 34,
+        "cost": 363,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0011555480000424723,
+        "feasible": true,
+        "lb": 363,
+        "removed_correct": 1,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 30
+      },
+      "primal_dual": {
+        "asserted": 34,
+        "cost": 363,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0001488289999542758,
+        "feasible": true,
+        "lb": 363,
+        "removed_correct": 1,
+        "tp": 30
+      },
+      "raw": {
+        "asserted": 35,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 2.4115999849527725e-05,
+        "feasible": false,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 31
+      }
+    },
+    "pairs": 35,
+    "strict_only_feasible": false,
+    "support": 3,
+    "wrong_in_support": 2
+  },
+  {
+    "block_edge_sizes": [],
+    "block_event_sizes": [],
+    "blocks": 0,
+    "coarse_scc": 0,
+    "corpus": "TCR",
+    "correct_supported_feasible": true,
+    "decisive": 87,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 39,
+    "gold_decisive": 88,
+    "id": "tcr-2010.01.18.uk.israel.livni",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 87,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00016415100003541738,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tie_class_counts": [],
+        "tp": 70,
+        "transitions": 0
+      },
+      "blocks_mip": {
+        "asserted": 87,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.0001504209999438899,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 70
+      },
+      "full_mip": {
+        "asserted": 87,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00011163399994984502,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 70
+      },
+      "greedy": {
+        "asserted": 87,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00023518600005445478,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 70
+      },
+      "ihs": {
+        "asserted": 87,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00026934599986816465,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 70
+      },
+      "insertion": {
+        "asserted": 87,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00312570300002335,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 70
+      },
+      "matched_mip": {
+        "asserted": 87,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00012782800013155793,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 70
+      },
+      "primal_dual": {
+        "asserted": 87,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00021008899989283236,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 70
+      },
+      "raw": {
+        "asserted": 87,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 5.932799990659987e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 70
+      }
+    },
+    "pairs": 88,
+    "strict_only_feasible": true,
+    "support": 0,
+    "wrong_in_support": 0
+  },
+  {
+    "block_edge_sizes": [
+      3
+    ],
+    "block_event_sizes": [
+      3
+    ],
+    "blocks": 1,
+    "coarse_scc": 3,
+    "corpus": "TCR",
+    "correct_supported_feasible": true,
+    "decisive": 138,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 56,
+    "gold_decisive": 138,
+    "id": "tcr-2010.02.03.cross.quake.resistant.housing",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 137,
+        "cost": 361,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0002923899999132118,
+        "feasible": true,
+        "lb": 361,
+        "removed_correct": 0,
+        "tie_class_counts": [
+          3
+        ],
+        "tp": 109,
+        "transitions": 12
+      },
+      "blocks_mip": {
+        "asserted": 137,
+        "cost": 361,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0014627400000790658,
+        "feasible": true,
+        "lb": 361,
+        "removed_correct": 0,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 109
+      },
+      "full_mip": {
+        "asserted": 137,
+        "cost": 361,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0022270530000696453,
+        "feasible": true,
+        "lb": 361,
+        "removed_correct": 0,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 109
+      },
+      "greedy": {
+        "asserted": 137,
+        "cost": 361,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.00036869199993816437,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 109
+      },
+      "ihs": {
+        "asserted": 137,
+        "cost": 361,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0005821750000905013,
+        "feasible": true,
+        "lb": 361,
+        "removed_correct": 0,
+        "tp": 109
+      },
+      "insertion": {
+        "asserted": 137,
+        "cost": 361,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.00730767899995044,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 109
+      },
+      "matched_mip": {
+        "asserted": 137,
+        "cost": 361,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0013162440000087372,
+        "feasible": true,
+        "lb": 361,
+        "removed_correct": 0,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 109
+      },
+      "primal_dual": {
+        "asserted": 137,
+        "cost": 361,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.00047165299997686816,
+        "feasible": true,
+        "lb": 361,
+        "removed_correct": 0,
+        "tp": 109
+      },
+      "raw": {
+        "asserted": 138,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 8.565600001020357e-05,
+        "feasible": false,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 109
+      }
+    },
+    "pairs": 138,
+    "strict_only_feasible": false,
+    "support": 3,
+    "wrong_in_support": 1
+  },
+  {
+    "block_edge_sizes": [],
+    "block_event_sizes": [],
+    "blocks": 0,
+    "coarse_scc": 0,
+    "corpus": "TCR",
+    "correct_supported_feasible": true,
+    "decisive": 20,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 13,
+    "gold_decisive": 20,
+    "id": "tcr-2010.02.05.sotu.crowley.column",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 20,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 4.8241000058624195e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tie_class_counts": [],
+        "tp": 13,
+        "transitions": 0
+      },
+      "blocks_mip": {
+        "asserted": 20,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 3.0184000024746638e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 13
+      },
+      "full_mip": {
+        "asserted": 20,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 2.8991999897698406e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 13
+      },
+      "greedy": {
+        "asserted": 20,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 6.378299985954072e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 13
+      },
+      "ihs": {
+        "asserted": 20,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 8.075899995674263e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 13
+      },
+      "insertion": {
+        "asserted": 20,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00022753400003239221,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 13
+      },
+      "matched_mip": {
+        "asserted": 20,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 2.8542000109155197e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 13
+      },
+      "primal_dual": {
+        "asserted": 20,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 9.14539998575492e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 13
+      },
+      "raw": {
+        "asserted": 20,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 1.772599989635637e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 13
+      }
+    },
+    "pairs": 20,
+    "strict_only_feasible": true,
+    "support": 0,
+    "wrong_in_support": 0
+  },
+  {
+    "block_edge_sizes": [],
+    "block_event_sizes": [],
+    "blocks": 0,
+    "coarse_scc": 0,
+    "corpus": "TCR",
+    "correct_supported_feasible": true,
+    "decisive": 75,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 39,
+    "gold_decisive": 77,
+    "id": "tcr-2010.02.06.iran.nuclear",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 75,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00014220899993233616,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tie_class_counts": [],
+        "tp": 60,
+        "transitions": 0
+      },
+      "blocks_mip": {
+        "asserted": 75,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00010016700002779544,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 60
+      },
+      "full_mip": {
+        "asserted": 75,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 9.950599996955134e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 60
+      },
+      "greedy": {
+        "asserted": 75,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00017041000000972417,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 60
+      },
+      "ihs": {
+        "asserted": 75,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00023586699990119087,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 60
+      },
+      "insertion": {
+        "asserted": 75,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.0023968020000211254,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 60
+      },
+      "matched_mip": {
+        "asserted": 75,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 9.763399998519162e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 60
+      },
+      "primal_dual": {
+        "asserted": 75,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00017829199987318134,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 60
+      },
+      "raw": {
+        "asserted": 75,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 5.123500000081549e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 60
+      }
+    },
+    "pairs": 77,
+    "strict_only_feasible": true,
+    "support": 0,
+    "wrong_in_support": 0
+  },
+  {
+    "block_edge_sizes": [],
+    "block_event_sizes": [],
+    "blocks": 0,
+    "coarse_scc": 0,
+    "corpus": "TCR",
+    "correct_supported_feasible": true,
+    "decisive": 146,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 56,
+    "gold_decisive": 147,
+    "id": "tcr-2010.02.07.japan.prius.recall.ft",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 146,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00027566599987949303,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tie_class_counts": [],
+        "tp": 111,
+        "transitions": 0
+      },
+      "blocks_mip": {
+        "asserted": 146,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00017652899987297133,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 111
+      },
+      "full_mip": {
+        "asserted": 146,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00018016500007433933,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 111
+      },
+      "greedy": {
+        "asserted": 146,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00029364099987105874,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 111
+      },
+      "ihs": {
+        "asserted": 146,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.0004210189999866998,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 111
+      },
+      "insertion": {
+        "asserted": 146,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.008440974999984974,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 111
+      },
+      "matched_mip": {
+        "asserted": 146,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.0001778109999577282,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 111
+      },
+      "primal_dual": {
+        "asserted": 146,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00032698099994377117,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 111
+      },
+      "raw": {
+        "asserted": 146,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 9.27859998682834e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 111
+      }
+    },
+    "pairs": 147,
+    "strict_only_feasible": true,
+    "support": 0,
+    "wrong_in_support": 0
+  },
+  {
+    "block_edge_sizes": [
+      6
+    ],
+    "block_event_sizes": [
+      4
+    ],
+    "blocks": 1,
+    "coarse_scc": 6,
+    "corpus": "TCR",
+    "correct_supported_feasible": true,
+    "decisive": 119,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 63,
+    "gold_decisive": 120,
+    "id": "tcr-2010.02.26.census.redistricting",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 118,
+        "cost": 396,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0002887740001824568,
+        "feasible": true,
+        "lb": 396,
+        "removed_correct": 1,
+        "tie_class_counts": [
+          4
+        ],
+        "tp": 83,
+        "transitions": 32
+      },
+      "blocks_mip": {
+        "asserted": 118,
+        "cost": 396,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.001346778999959497,
+        "feasible": true,
+        "lb": 396,
+        "removed_correct": 1,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 83
+      },
+      "full_mip": {
+        "asserted": 118,
+        "cost": 396,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0024777910000466363,
+        "feasible": true,
+        "lb": 396,
+        "removed_correct": 1,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 83
+      },
+      "greedy": {
+        "asserted": 118,
+        "cost": 396,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.00035602299999482057,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 1,
+        "tp": 83
+      },
+      "ihs": {
+        "asserted": 118,
+        "cost": 396,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0005482960000335879,
+        "feasible": true,
+        "lb": 396,
+        "removed_correct": 1,
+        "tp": 83
+      },
+      "insertion": {
+        "asserted": 118,
+        "cost": 396,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.00594640900021659,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 1,
+        "tp": 83
+      },
+      "matched_mip": {
+        "asserted": 118,
+        "cost": 396,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0013127390000136074,
+        "feasible": true,
+        "lb": 396,
+        "removed_correct": 1,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 83
+      },
+      "primal_dual": {
+        "asserted": 118,
+        "cost": 396,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.00044738699989466113,
+        "feasible": true,
+        "lb": 396,
+        "removed_correct": 1,
+        "tp": 83
+      },
+      "raw": {
+        "asserted": 119,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 9.764400010681129e-05,
+        "feasible": false,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 84
+      }
+    },
+    "pairs": 120,
+    "strict_only_feasible": false,
+    "support": 6,
+    "wrong_in_support": 5
+  },
+  {
+    "block_edge_sizes": [],
+    "block_event_sizes": [],
+    "blocks": 0,
+    "coarse_scc": 0,
+    "corpus": "TCR",
+    "correct_supported_feasible": true,
+    "decisive": 76,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 35,
+    "gold_decisive": 77,
+    "id": "tcr-2010.03.02.health.care",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 76,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.0001405759999215661,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tie_class_counts": [],
+        "tp": 63,
+        "transitions": 0
+      },
+      "blocks_mip": {
+        "asserted": 76,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 9.73129999692901e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 63
+      },
+      "full_mip": {
+        "asserted": 76,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 9.530000011181983e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 63
+      },
+      "greedy": {
+        "asserted": 76,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00017517700007374515,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 63
+      },
+      "ihs": {
+        "asserted": 76,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00024576200007686566,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 63
+      },
+      "insertion": {
+        "asserted": 76,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.002346819000194955,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 63
+      },
+      "matched_mip": {
+        "asserted": 76,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 9.53899998421548e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 63
+      },
+      "primal_dual": {
+        "asserted": 76,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.000180125000042608,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 63
+      },
+      "raw": {
+        "asserted": 76,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 8.020799987207283e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 63
+      }
+    },
+    "pairs": 77,
+    "strict_only_feasible": true,
+    "support": 0,
+    "wrong_in_support": 0
+  },
+  {
+    "block_edge_sizes": [
+      3
+    ],
+    "block_event_sizes": [
+      3
+    ],
+    "blocks": 1,
+    "coarse_scc": 3,
+    "corpus": "TCR",
+    "correct_supported_feasible": true,
+    "decisive": 64,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 28,
+    "gold_decisive": 64,
+    "id": "tcr-2010.03.02.japan.unemployment.ft",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 63,
+        "cost": 316,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.00016496199987159343,
+        "feasible": true,
+        "lb": 316,
+        "removed_correct": 0,
+        "tie_class_counts": [
+          3
+        ],
+        "tp": 52,
+        "transitions": 12
+      },
+      "blocks_mip": {
+        "asserted": 63,
+        "cost": 316,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0012360270000044693,
+        "feasible": true,
+        "lb": 316,
+        "removed_correct": 0,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 52
+      },
+      "full_mip": {
+        "asserted": 63,
+        "cost": 316,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.001953930999889053,
+        "feasible": true,
+        "lb": 316,
+        "removed_correct": 0,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 52
+      },
+      "greedy": {
+        "asserted": 63,
+        "cost": 316,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.00018353999985265546,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 52
+      },
+      "ihs": {
+        "asserted": 63,
+        "cost": 316,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0002972570000565611,
+        "feasible": true,
+        "lb": 316,
+        "removed_correct": 0,
+        "tp": 52
+      },
+      "insertion": {
+        "asserted": 63,
+        "cost": 316,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0016617219998806831,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 52
+      },
+      "matched_mip": {
+        "asserted": 63,
+        "cost": 316,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.001113305999979275,
+        "feasible": true,
+        "lb": 316,
+        "removed_correct": 0,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 52
+      },
+      "primal_dual": {
+        "asserted": 63,
+        "cost": 316,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.00023088000011739496,
+        "feasible": true,
+        "lb": 316,
+        "removed_correct": 0,
+        "tp": 52
+      },
+      "raw": {
+        "asserted": 64,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 3.968900000472786e-05,
+        "feasible": false,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 52
+      }
+    },
+    "pairs": 64,
+    "strict_only_feasible": false,
+    "support": 3,
+    "wrong_in_support": 1
+  },
+  {
+    "block_edge_sizes": [],
+    "block_event_sizes": [],
+    "blocks": 0,
+    "coarse_scc": 0,
+    "corpus": "TCR",
+    "correct_supported_feasible": true,
+    "decisive": 119,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 46,
+    "gold_decisive": 119,
+    "id": "tcr-2010.03.17.france.eta.policeman",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 119,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00021904200002609286,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tie_class_counts": [],
+        "tp": 104,
+        "transitions": 0
+      },
+      "blocks_mip": {
+        "asserted": 119,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00020755500008817762,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 104
+      },
+      "full_mip": {
+        "asserted": 119,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00028860399993391184,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 104
+      },
+      "greedy": {
+        "asserted": 119,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00028290499994909624,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 104
+      },
+      "ihs": {
+        "asserted": 119,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00035769600003732194,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 104
+      },
+      "insertion": {
+        "asserted": 119,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.005492531999834682,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 104
+      },
+      "matched_mip": {
+        "asserted": 119,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00014717599992764008,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 104
+      },
+      "primal_dual": {
+        "asserted": 119,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.0003861069999402389,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 104
+      },
+      "raw": {
+        "asserted": 119,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 8.206999996218656e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 104
+      }
+    },
+    "pairs": 119,
+    "strict_only_feasible": true,
+    "support": 0,
+    "wrong_in_support": 0
+  },
+  {
+    "block_edge_sizes": [
+      6
+    ],
+    "block_event_sizes": [
+      4
+    ],
+    "blocks": 1,
+    "coarse_scc": 6,
+    "corpus": "TCR",
+    "correct_supported_feasible": true,
+    "decisive": 96,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 44,
+    "gold_decisive": 96,
+    "id": "tcr-2010.03.22.africa.elephants.ivory.trade",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 95,
+        "cost": 342,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.00023693799994362053,
+        "feasible": true,
+        "lb": 342,
+        "removed_correct": 0,
+        "tie_class_counts": [
+          4
+        ],
+        "tp": 73,
+        "transitions": 32
+      },
+      "blocks_mip": {
+        "asserted": 95,
+        "cost": 342,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0015641580000647082,
+        "feasible": true,
+        "lb": 342,
+        "removed_correct": 0,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 73
+      },
+      "full_mip": {
+        "asserted": 95,
+        "cost": 342,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0018183219999627909,
+        "feasible": true,
+        "lb": 342,
+        "removed_correct": 0,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 73
+      },
+      "greedy": {
+        "asserted": 95,
+        "cost": 342,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.00027686700013873633,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 73
+      },
+      "ihs": {
+        "asserted": 95,
+        "cost": 342,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.00041162500019709114,
+        "feasible": true,
+        "lb": 342,
+        "removed_correct": 0,
+        "tp": 73
+      },
+      "insertion": {
+        "asserted": 95,
+        "cost": 342,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0038141449999784527,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 73
+      },
+      "matched_mip": {
+        "asserted": 95,
+        "cost": 342,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.001369092000004457,
+        "feasible": true,
+        "lb": 342,
+        "removed_correct": 0,
+        "solver_calls": 1,
+        "statuses": [
+          "optimal"
+        ],
+        "tp": 73
+      },
+      "primal_dual": {
+        "asserted": 95,
+        "cost": 342,
+        "deleted_outside_support": 0,
+        "edits": 1,
+        "elapsed": 0.0003673599999274302,
+        "feasible": true,
+        "lb": 342,
+        "removed_correct": 0,
+        "tp": 73
+      },
+      "raw": {
+        "asserted": 96,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 6.110000003900495e-05,
+        "feasible": false,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 73
+      }
+    },
+    "pairs": 96,
+    "strict_only_feasible": false,
+    "support": 6,
+    "wrong_in_support": 4
+  },
+  {
+    "block_edge_sizes": [],
+    "block_event_sizes": [],
+    "blocks": 0,
+    "coarse_scc": 0,
+    "corpus": "TCR",
+    "correct_supported_feasible": true,
+    "decisive": 83,
+    "equal_decisive": 0,
+    "equal_in_support": 0,
+    "events": 47,
+    "gold_decisive": 85,
+    "id": "tcr-2010.03.23.how.get.headhunted",
+    "methods": {
+      "block_order_dp": {
+        "asserted": 83,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.000186924000217914,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tie_class_counts": [],
+        "tp": 67,
+        "transitions": 0
+      },
+      "blocks_mip": {
+        "asserted": 83,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.0001690690000941686,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 67
+      },
+      "full_mip": {
+        "asserted": 83,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00011241499987590942,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 67
+      },
+      "greedy": {
+        "asserted": 83,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.0002973569999085157,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 67
+      },
+      "ihs": {
+        "asserted": 83,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00026780299981510325,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 67
+      },
+      "insertion": {
+        "asserted": 83,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.003124711999817009,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 67
+      },
+      "matched_mip": {
+        "asserted": 83,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00011024199989151384,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "solver_calls": 0,
+        "tp": 67
+      },
+      "primal_dual": {
+        "asserted": 83,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 0.00021223199996711628,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 67
+      },
+      "raw": {
+        "asserted": 83,
+        "cost": 0,
+        "deleted_outside_support": 0,
+        "edits": 0,
+        "elapsed": 9.178499999507039e-05,
+        "feasible": true,
+        "lb": 0,
+        "removed_correct": 0,
+        "tp": 67
+      }
+    },
+    "pairs": 85,
+    "strict_only_feasible": true,
+    "support": 0,
+    "wrong_in_support": 0
+  }
+]

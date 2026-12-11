@@ -1,0 +1,377 @@
+{
+  "change_best_vs_raw_f1_points": 0.28728327267792886,
+  "documents": [
+    {
+      "blocks": [],
+      "document": "tcr-2010.01.01.iran.moussavi",
+      "exact_cost_solution_edits": 0,
+      "repairs": 1
+    },
+    {
+      "blocks": [],
+      "document": "tcr-2010.01.02.pakistan.attacks",
+      "exact_cost_solution_edits": 0,
+      "repairs": 1
+    },
+    {
+      "blocks": [],
+      "document": "tcr-2010.01.03.japan.jal.airlines.ft",
+      "exact_cost_solution_edits": 0,
+      "repairs": 1
+    },
+    {
+      "blocks": [
+        {
+          "assertions": 17,
+          "events": 8,
+          "minimal_repairs": 25
+        }
+      ],
+      "document": "tcr-2010.01.06.tennis.qatar.federer.nadal",
+      "exact_cost_solution_edits": 2,
+      "repairs": 25
+    },
+    {
+      "blocks": [],
+      "document": "tcr-2010.01.07.water.justice",
+      "exact_cost_solution_edits": 0,
+      "repairs": 1
+    },
+    {
+      "blocks": [],
+      "document": "tcr-2010.01.07.winter.weather",
+      "exact_cost_solution_edits": 0,
+      "repairs": 1
+    },
+    {
+      "blocks": [
+        {
+          "assertions": 3,
+          "events": 3,
+          "minimal_repairs": 3
+        }
+      ],
+      "document": "tcr-2010.01.08.facebook.bra.color",
+      "exact_cost_solution_edits": 1,
+      "repairs": 3
+    },
+    {
+      "blocks": [
+        {
+          "assertions": 12,
+          "events": 6,
+          "minimal_repairs": 12
+        }
+      ],
+      "document": "tcr-2010.01.12.haiti.earthquake",
+      "exact_cost_solution_edits": 2,
+      "repairs": 12
+    },
+    {
+      "blocks": [
+        {
+          "assertions": 8,
+          "events": 5,
+          "minimal_repairs": 7
+        }
+      ],
+      "document": "tcr-2010.01.12.turkey.israel",
+      "exact_cost_solution_edits": 1,
+      "repairs": 7
+    },
+    {
+      "blocks": [],
+      "document": "tcr-2010.01.12.uk.islamist.group.ban",
+      "exact_cost_solution_edits": 0,
+      "repairs": 1
+    },
+    {
+      "blocks": [
+        {
+          "assertions": 3,
+          "events": 3,
+          "minimal_repairs": 3
+        }
+      ],
+      "document": "tcr-2010.01.13.google.china.exit",
+      "exact_cost_solution_edits": 1,
+      "repairs": 3
+    },
+    {
+      "blocks": [],
+      "document": "tcr-2010.01.13.haiti.un.mission",
+      "exact_cost_solution_edits": 0,
+      "repairs": 1
+    },
+    {
+      "blocks": [],
+      "document": "tcr-2010.01.13.mexico.human.traffic.drug",
+      "exact_cost_solution_edits": 0,
+      "repairs": 1
+    },
+    {
+      "blocks": [
+        {
+          "assertions": 3,
+          "events": 3,
+          "minimal_repairs": 3
+        }
+      ],
+      "document": "tcr-2010.01.18.sherlock.holmes.tourism.london",
+      "exact_cost_solution_edits": 1,
+      "repairs": 3
+    },
+    {
+      "blocks": [],
+      "document": "tcr-2010.01.18.uk.israel.livni",
+      "exact_cost_solution_edits": 0,
+      "repairs": 1
+    },
+    {
+      "blocks": [
+        {
+          "assertions": 3,
+          "events": 3,
+          "minimal_repairs": 3
+        }
+      ],
+      "document": "tcr-2010.02.03.cross.quake.resistant.housing",
+      "exact_cost_solution_edits": 1,
+      "repairs": 3
+    },
+    {
+      "blocks": [],
+      "document": "tcr-2010.02.05.sotu.crowley.column",
+      "exact_cost_solution_edits": 0,
+      "repairs": 1
+    },
+    {
+      "blocks": [],
+      "document": "tcr-2010.02.06.iran.nuclear",
+      "exact_cost_solution_edits": 0,
+      "repairs": 1
+    },
+    {
+      "blocks": [],
+      "document": "tcr-2010.02.07.japan.prius.recall.ft",
+      "exact_cost_solution_edits": 0,
+      "repairs": 1
+    },
+    {
+      "blocks": [
+        {
+          "assertions": 6,
+          "events": 4,
+          "minimal_repairs": 5
+        }
+      ],
+      "document": "tcr-2010.02.26.census.redistricting",
+      "exact_cost_solution_edits": 1,
+      "repairs": 5
+    },
+    {
+      "blocks": [],
+      "document": "tcr-2010.03.02.health.care",
+      "exact_cost_solution_edits": 0,
+      "repairs": 1
+    },
+    {
+      "blocks": [
+        {
+          "assertions": 3,
+          "events": 3,
+          "minimal_repairs": 3
+        }
+      ],
+      "document": "tcr-2010.03.02.japan.unemployment.ft",
+      "exact_cost_solution_edits": 1,
+      "repairs": 3
+    },
+    {
+      "blocks": [],
+      "document": "tcr-2010.03.17.france.eta.policeman",
+      "exact_cost_solution_edits": 0,
+      "repairs": 1
+    },
+    {
+      "blocks": [
+        {
+          "assertions": 6,
+          "events": 4,
+          "minimal_repairs": 5
+        }
+      ],
+      "document": "tcr-2010.03.22.africa.elephants.ivory.trade",
+      "exact_cost_solution_edits": 1,
+      "repairs": 5
+    },
+    {
+      "blocks": [],
+      "document": "tcr-2010.03.23.how.get.headhunted",
+      "exact_cost_solution_edits": 0,
+      "repairs": 1
+    }
+  ],
+  "matching_exact_edits_per_document": {
+    "best": {
+      "correct_lost": 1,
+      "edits": 12,
+      "f1": 0.7925176560412293,
+      "fraction": "4152/5239"
+    },
+    "by_edits": [
+      {
+        "count": 1215,
+        "edits": 12,
+        "max_correct_lost": 8,
+        "min_correct_lost": 1
+      }
+    ],
+    "count": 1215,
+    "worst": {
+      "correct_lost": 8,
+      "edits": 12,
+      "f1": 0.7898453903416682,
+      "fraction": "4138/5239"
+    }
+  },
+  "raw": {
+    "G": 2646,
+    "P": 2605,
+    "T": 2077,
+    "f1": 0.7910874119215388,
+    "fraction": "4154/5251"
+  },
+  "scope": "TCR: all 25 documents, all nonredundant deletion-only repairs, no relabeling or closure",
+  "unconstrained": {
+    "best": {
+      "correct_lost": 0,
+      "edits": 19,
+      "f1": 0.793960244648318,
+      "fraction": "2077/2616"
+    },
+    "by_edits": [
+      {
+        "count": 1215,
+        "edits": 12,
+        "max_correct_lost": 8,
+        "min_correct_lost": 1
+      },
+      {
+        "count": 21384,
+        "edits": 13,
+        "max_correct_lost": 10,
+        "min_correct_lost": 0
+      },
+      {
+        "count": 132921,
+        "edits": 14,
+        "max_correct_lost": 12,
+        "min_correct_lost": 0
+      },
+      {
+        "count": 434970,
+        "edits": 15,
+        "max_correct_lost": 13,
+        "min_correct_lost": 0
+      },
+      {
+        "count": 881361,
+        "edits": 16,
+        "max_correct_lost": 15,
+        "min_correct_lost": 0
+      },
+      {
+        "count": 1148661,
+        "edits": 17,
+        "max_correct_lost": 16,
+        "min_correct_lost": 0
+      },
+      {
+        "count": 1003590,
+        "edits": 18,
+        "max_correct_lost": 17,
+        "min_correct_lost": 0
+      },
+      {
+        "count": 928746,
+        "edits": 19,
+        "max_correct_lost": 18,
+        "min_correct_lost": 0
+      },
+      {
+        "count": 1242459,
+        "edits": 20,
+        "max_correct_lost": 20,
+        "min_correct_lost": 1
+      },
+      {
+        "count": 1601613,
+        "edits": 21,
+        "max_correct_lost": 21,
+        "min_correct_lost": 3
+      },
+      {
+        "count": 1558602,
+        "edits": 22,
+        "max_correct_lost": 21,
+        "min_correct_lost": 4
+      },
+      {
+        "count": 1291302,
+        "edits": 23,
+        "max_correct_lost": 22,
+        "min_correct_lost": 5
+      },
+      {
+        "count": 956448,
+        "edits": 24,
+        "max_correct_lost": 23,
+        "min_correct_lost": 6
+      },
+      {
+        "count": 656829,
+        "edits": 25,
+        "max_correct_lost": 23,
+        "min_correct_lost": 6
+      },
+      {
+        "count": 443961,
+        "edits": 26,
+        "max_correct_lost": 24,
+        "min_correct_lost": 7
+      },
+      {
+        "count": 268272,
+        "edits": 27,
+        "max_correct_lost": 24,
+        "min_correct_lost": 9
+      },
+      {
+        "count": 135594,
+        "edits": 28,
+        "max_correct_lost": 23,
+        "min_correct_lost": 10
+      },
+      {
+        "count": 43740,
+        "edits": 29,
+        "max_correct_lost": 23,
+        "min_correct_lost": 11
+      },
+      {
+        "count": 5832,
+        "edits": 30,
+        "max_correct_lost": 22,
+        "min_correct_lost": 12
+      }
+    ],
+    "count": 12757500,
+    "worst": {
+      "correct_lost": 24,
+      "edits": 26,
+      "f1": 0.7858373205741627,
+      "fraction": "4106/5225"
+    }
+  }
+}

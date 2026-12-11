@@ -1,0 +1,33 @@
+{
+  "independent_oracle": "finite-rank semantics, minimal subset truth table",
+  "targeted_figure_eight": "passed",
+  "enumerations": [
+    {
+      "n": 3,
+      "graphs": 64,
+      "infeasible": 14,
+      "minimal_infeasible": 14,
+      "graphs_strictly_better_than_conflicting_scc": 0,
+      "support_memberships": 42,
+      "mismatches": 0
+    },
+    {
+      "n": 4,
+      "graphs": 4096,
+      "infeasible": 2408,
+      "minimal_infeasible": 146,
+      "graphs_strictly_better_than_conflicting_scc": 168,
+      "support_memberships": 10476,
+      "mismatches": 0
+    },
+    {
+      "n": 5,
+      "graphs": 1048576,
+      "infeasible": 905952,
+      "minimal_infeasible": 1334,
+      "graphs_strictly_better_than_conflicting_scc": 56560,
+      "support_memberships": 6058840,
+      "mismatches": 0
+    }
+  ]
+}

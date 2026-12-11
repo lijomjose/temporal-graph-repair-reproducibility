@@ -1,0 +1,10 @@
+**/__pycache__/
+*.pyc
+.env
+*.env
+raw/
+cache/
+private/
+predictions.json
+evaluation_only.json
+edit_logs.json

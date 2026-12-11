@@ -1,0 +1,1004 @@
+{
+  "checks": {
+    "graphs": [
+      {
+        "cycle_rank_cap_attained": 64,
+        "graphs": 64,
+        "n": 3,
+        "nonredundant_repairs": 92
+      },
+      {
+        "cycle_rank_cap_attained": 4096,
+        "graphs": 4096,
+        "n": 4,
+        "nonredundant_repairs": 12964
+      }
+    ],
+    "integer_F1_configurations": 55228,
+    "known_mixed_family": {
+      "chains": 3,
+      "cycle_rank": 2,
+      "edges": 1200,
+      "exact_repair_count": 480000,
+      "maximum_edits": 2,
+      "subset_masks": 8,
+      "vertices": 1199
+    },
+    "mismatches": 0
+  },
+  "corpora": {
+    "omni": {
+      "P": 2324,
+      "U": 553,
+      "U_gain_F1_points": 13.504273504273504,
+      "U_gain_fraction": "79/585",
+      "blocks": 23,
+      "exact_concrete_repairs": null,
+      "partially_enumerated_cap": 530,
+      "partially_enumerated_cap_gain_F1_points": 12.870325400679942,
+      "partially_enumerated_cap_gain_fraction": "265/2059",
+      "support": 709,
+      "support_gain_F1_points": 17.999492256918,
+      "support_gain_fraction": "709/3939",
+      "unenumerated_blocks": 9,
+      "whole_graph_cycle_rank": 2025,
+      "whole_graph_cycle_rank_gain_F1_points": 77.20167746854746,
+      "whole_graph_cycle_rank_gain_fraction": "2025/2623"
+    },
+    "tcr": {
+      "P": 2605,
+      "U": 32,
+      "U_gain_F1_points": 0.6179992275009656,
+      "U_gain_fraction": "16/2589",
+      "blocks": 10,
+      "exact_concrete_repairs": 12757500,
+      "partially_enumerated_cap": 30,
+      "partially_enumerated_cap_gain_F1_points": 0.5791505791505791,
+      "partially_enumerated_cap_gain_fraction": "3/518",
+      "support": 64,
+      "support_gain_F1_points": 1.2436844150796735,
+      "support_gain_fraction": "32/2573",
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 1597,
+      "whole_graph_cycle_rank_gain_F1_points": 44.20149460282314,
+      "whole_graph_cycle_rank_gain_fraction": "1597/3613"
+    }
+  },
+  "documents": {
+    "omni-11": {
+      "P": 104,
+      "U": 6,
+      "blocks": 1,
+      "concrete_repairs": 9,
+      "partially_enumerated_cap": 5,
+      "series_profiles": [
+        {
+          "chain_lengths": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "chains": 10,
+          "concrete_repairs": 9,
+          "edit_histogram": {
+            "1": 1,
+            "3": 4,
+            "4": 2,
+            "5": 2
+          },
+          "maximum_edits": 5,
+          "original_edges": 10
+        }
+      ],
+      "support": 10,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 90
+    },
+    "omni-12": {
+      "P": 120,
+      "U": 24,
+      "blocks": 2,
+      "concrete_repairs": null,
+      "partially_enumerated_cap": 20,
+      "series_profiles": [
+        {
+          "chain_lengths": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "chains": 6,
+          "concrete_repairs": 5,
+          "edit_histogram": {
+            "1": 1,
+            "2": 3,
+            "3": 1
+          },
+          "maximum_edits": 3,
+          "original_edges": 6
+        },
+        null
+      ],
+      "support": 34,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 105
+    },
+    "omni-13": {
+      "P": 111,
+      "U": 49,
+      "blocks": 1,
+      "concrete_repairs": null,
+      "partially_enumerated_cap": 49,
+      "series_profiles": [
+        null
+      ],
+      "support": 60,
+      "unenumerated_blocks": 1,
+      "whole_graph_cycle_rank": 96
+    },
+    "omni-14": {
+      "P": 117,
+      "U": 6,
+      "blocks": 1,
+      "concrete_repairs": 9,
+      "partially_enumerated_cap": 5,
+      "series_profiles": [
+        {
+          "chain_lengths": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "chains": 10,
+          "concrete_repairs": 9,
+          "edit_histogram": {
+            "1": 1,
+            "3": 4,
+            "4": 2,
+            "5": 2
+          },
+          "maximum_edits": 5,
+          "original_edges": 10
+        }
+      ],
+      "support": 10,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 102
+    },
+    "omni-15": {
+      "P": 91,
+      "U": 6,
+      "blocks": 1,
+      "concrete_repairs": 9,
+      "partially_enumerated_cap": 5,
+      "series_profiles": [
+        {
+          "chain_lengths": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "chains": 10,
+          "concrete_repairs": 9,
+          "edit_histogram": {
+            "1": 1,
+            "3": 4,
+            "4": 2,
+            "5": 2
+          },
+          "maximum_edits": 5,
+          "original_edges": 10
+        }
+      ],
+      "support": 10,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 78
+    },
+    "omni-16": {
+      "P": 135,
+      "U": 77,
+      "blocks": 1,
+      "concrete_repairs": null,
+      "partially_enumerated_cap": 77,
+      "series_profiles": [
+        null
+      ],
+      "support": 90,
+      "unenumerated_blocks": 1,
+      "whole_graph_cycle_rank": 119
+    },
+    "omni-17": {
+      "P": 136,
+      "U": 36,
+      "blocks": 1,
+      "concrete_repairs": null,
+      "partially_enumerated_cap": 36,
+      "series_profiles": [
+        null
+      ],
+      "support": 45,
+      "unenumerated_blocks": 1,
+      "whole_graph_cycle_rank": 120
+    },
+    "omni-18": {
+      "P": 78,
+      "U": 66,
+      "blocks": 1,
+      "concrete_repairs": null,
+      "partially_enumerated_cap": 66,
+      "series_profiles": [
+        null
+      ],
+      "support": 78,
+      "unenumerated_blocks": 1,
+      "whole_graph_cycle_rank": 66
+    },
+    "omni-19": {
+      "P": 136,
+      "U": 55,
+      "blocks": 1,
+      "concrete_repairs": null,
+      "partially_enumerated_cap": 55,
+      "series_profiles": [
+        null
+      ],
+      "support": 66,
+      "unenumerated_blocks": 1,
+      "whole_graph_cycle_rank": 120
+    },
+    "omni-20": {
+      "P": 118,
+      "U": 30,
+      "blocks": 2,
+      "concrete_repairs": null,
+      "partially_enumerated_cap": 30,
+      "series_profiles": [
+        null,
+        {
+          "chain_lengths": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "chains": 6,
+          "concrete_repairs": 5,
+          "edit_histogram": {
+            "1": 1,
+            "2": 3,
+            "3": 1
+          },
+          "maximum_edits": 3,
+          "original_edges": 6
+        }
+      ],
+      "support": 41,
+      "unenumerated_blocks": 1,
+      "whole_graph_cycle_rank": 103
+    },
+    "omni-21": {
+      "P": 136,
+      "U": 6,
+      "blocks": 1,
+      "concrete_repairs": 11,
+      "partially_enumerated_cap": 5,
+      "series_profiles": [
+        {
+          "chain_lengths": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "chains": 10,
+          "concrete_repairs": 11,
+          "edit_histogram": {
+            "2": 2,
+            "3": 3,
+            "4": 5,
+            "5": 1
+          },
+          "maximum_edits": 5,
+          "original_edges": 10
+        }
+      ],
+      "support": 10,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 120
+    },
+    "omni-22": {
+      "P": 69,
+      "U": 22,
+      "blocks": 1,
+      "concrete_repairs": null,
+      "partially_enumerated_cap": 22,
+      "series_profiles": [
+        null
+      ],
+      "support": 30,
+      "unenumerated_blocks": 1,
+      "whole_graph_cycle_rank": 56
+    },
+    "omni-23": {
+      "P": 90,
+      "U": 0,
+      "blocks": 0,
+      "concrete_repairs": 1,
+      "partially_enumerated_cap": 0,
+      "series_profiles": [],
+      "support": 0,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 76
+    },
+    "omni-24": {
+      "P": 117,
+      "U": 6,
+      "blocks": 1,
+      "concrete_repairs": 9,
+      "partially_enumerated_cap": 5,
+      "series_profiles": [
+        {
+          "chain_lengths": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "chains": 10,
+          "concrete_repairs": 9,
+          "edit_histogram": {
+            "1": 1,
+            "3": 4,
+            "4": 2,
+            "5": 2
+          },
+          "maximum_edits": 5,
+          "original_edges": 10
+        }
+      ],
+      "support": 10,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 102
+    },
+    "omni-25": {
+      "P": 120,
+      "U": 13,
+      "blocks": 2,
+      "concrete_repairs": 125,
+      "partially_enumerated_cap": 11,
+      "series_profiles": [
+        {
+          "chain_lengths": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "chains": 15,
+          "concrete_repairs": 25,
+          "edit_histogram": {
+            "3": 4,
+            "4": 8,
+            "5": 4,
+            "6": 3,
+            "7": 4,
+            "8": 2
+          },
+          "maximum_edits": 8,
+          "original_edges": 15
+        },
+        {
+          "chain_lengths": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "chains": 6,
+          "concrete_repairs": 5,
+          "edit_histogram": {
+            "1": 1,
+            "2": 3,
+            "3": 1
+          },
+          "maximum_edits": 3,
+          "original_edges": 6
+        }
+      ],
+      "support": 21,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 105
+    },
+    "omni-26": {
+      "P": 153,
+      "U": 36,
+      "blocks": 1,
+      "concrete_repairs": null,
+      "partially_enumerated_cap": 36,
+      "series_profiles": [
+        null
+      ],
+      "support": 45,
+      "unenumerated_blocks": 1,
+      "whole_graph_cycle_rank": 136
+    },
+    "omni-27": {
+      "P": 106,
+      "U": 59,
+      "blocks": 1,
+      "concrete_repairs": null,
+      "partially_enumerated_cap": 59,
+      "series_profiles": [
+        null
+      ],
+      "support": 71,
+      "unenumerated_blocks": 1,
+      "whole_graph_cycle_rank": 91
+    },
+    "omni-28": {
+      "P": 105,
+      "U": 21,
+      "blocks": 1,
+      "concrete_repairs": null,
+      "partially_enumerated_cap": 16,
+      "series_profiles": [
+        null
+      ],
+      "support": 28,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 91
+    },
+    "omni-29": {
+      "P": 153,
+      "U": 22,
+      "blocks": 2,
+      "concrete_repairs": null,
+      "partially_enumerated_cap": 18,
+      "series_profiles": [
+        null,
+        {
+          "chain_lengths": [
+            3
+          ],
+          "chains": 1,
+          "concrete_repairs": 3,
+          "edit_histogram": {
+            "1": 3
+          },
+          "maximum_edits": 1,
+          "original_edges": 3
+        }
+      ],
+      "support": 31,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 136
+    },
+    "omni-30": {
+      "P": 129,
+      "U": 13,
+      "blocks": 1,
+      "concrete_repairs": null,
+      "partially_enumerated_cap": 10,
+      "series_profiles": [
+        null
+      ],
+      "support": 19,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 113
+    },
+    "tcr-2010.01.01.iran.moussavi": {
+      "P": 141,
+      "U": 0,
+      "blocks": 0,
+      "concrete_repairs": 1,
+      "partially_enumerated_cap": 0,
+      "series_profiles": [],
+      "support": 0,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 99
+    },
+    "tcr-2010.01.02.pakistan.attacks": {
+      "P": 80,
+      "U": 0,
+      "blocks": 0,
+      "concrete_repairs": 1,
+      "partially_enumerated_cap": 0,
+      "series_profiles": [],
+      "support": 0,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 53
+    },
+    "tcr-2010.01.03.japan.jal.airlines.ft": {
+      "P": 33,
+      "U": 0,
+      "blocks": 0,
+      "concrete_repairs": 1,
+      "partially_enumerated_cap": 0,
+      "series_profiles": [],
+      "support": 0,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 16
+    },
+    "tcr-2010.01.06.tennis.qatar.federer.nadal": {
+      "P": 55,
+      "U": 10,
+      "blocks": 1,
+      "concrete_repairs": 25,
+      "partially_enumerated_cap": 9,
+      "series_profiles": [
+        {
+          "chain_lengths": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            2
+          ],
+          "chains": 16,
+          "concrete_repairs": 25,
+          "edit_histogram": {
+            "2": 1,
+            "3": 9,
+            "7": 9,
+            "9": 6
+          },
+          "maximum_edits": 9,
+          "original_edges": 17
+        }
+      ],
+      "support": 17,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 35
+    },
+    "tcr-2010.01.07.water.justice": {
+      "P": 89,
+      "U": 0,
+      "blocks": 0,
+      "concrete_repairs": 1,
+      "partially_enumerated_cap": 0,
+      "series_profiles": [],
+      "support": 0,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 51
+    },
+    "tcr-2010.01.07.winter.weather": {
+      "P": 98,
+      "U": 0,
+      "blocks": 0,
+      "concrete_repairs": 1,
+      "partially_enumerated_cap": 0,
+      "series_profiles": [],
+      "support": 0,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 47
+    },
+    "tcr-2010.01.08.facebook.bra.color": {
+      "P": 78,
+      "U": 1,
+      "blocks": 1,
+      "concrete_repairs": 3,
+      "partially_enumerated_cap": 1,
+      "series_profiles": [
+        {
+          "chain_lengths": [
+            3
+          ],
+          "chains": 1,
+          "concrete_repairs": 3,
+          "edit_histogram": {
+            "1": 3
+          },
+          "maximum_edits": 1,
+          "original_edges": 3
+        }
+      ],
+      "support": 3,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 46
+    },
+    "tcr-2010.01.12.haiti.earthquake": {
+      "P": 271,
+      "U": 7,
+      "blocks": 1,
+      "concrete_repairs": 12,
+      "partially_enumerated_cap": 7,
+      "series_profiles": [
+        {
+          "chain_lengths": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "chains": 12,
+          "concrete_repairs": 12,
+          "edit_histogram": {
+            "2": 5,
+            "3": 3,
+            "4": 1,
+            "5": 1,
+            "6": 1,
+            "7": 1
+          },
+          "maximum_edits": 7,
+          "original_edges": 12
+        }
+      ],
+      "support": 12,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 169
+    },
+    "tcr-2010.01.12.turkey.israel": {
+      "P": 178,
+      "U": 4,
+      "blocks": 1,
+      "concrete_repairs": 7,
+      "partially_enumerated_cap": 3,
+      "series_profiles": [
+        {
+          "chain_lengths": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "chains": 8,
+          "concrete_repairs": 7,
+          "edit_histogram": {
+            "1": 1,
+            "2": 2,
+            "3": 4
+          },
+          "maximum_edits": 3,
+          "original_edges": 8
+        }
+      ],
+      "support": 8,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 113
+    },
+    "tcr-2010.01.12.uk.islamist.group.ban": {
+      "P": 104,
+      "U": 0,
+      "blocks": 0,
+      "concrete_repairs": 1,
+      "partially_enumerated_cap": 0,
+      "series_profiles": [],
+      "support": 0,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 67
+    },
+    "tcr-2010.01.13.google.china.exit": {
+      "P": 171,
+      "U": 1,
+      "blocks": 1,
+      "concrete_repairs": 3,
+      "partially_enumerated_cap": 1,
+      "series_profiles": [
+        {
+          "chain_lengths": [
+            3
+          ],
+          "chains": 1,
+          "concrete_repairs": 3,
+          "edit_histogram": {
+            "1": 3
+          },
+          "maximum_edits": 1,
+          "original_edges": 3
+        }
+      ],
+      "support": 3,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 114
+    },
+    "tcr-2010.01.13.haiti.un.mission": {
+      "P": 69,
+      "U": 0,
+      "blocks": 0,
+      "concrete_repairs": 1,
+      "partially_enumerated_cap": 0,
+      "series_profiles": [],
+      "support": 0,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 39
+    },
+    "tcr-2010.01.13.mexico.human.traffic.drug": {
+      "P": 180,
+      "U": 0,
+      "blocks": 0,
+      "concrete_repairs": 1,
+      "partially_enumerated_cap": 0,
+      "series_profiles": [],
+      "support": 0,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 124
+    },
+    "tcr-2010.01.18.sherlock.holmes.tourism.london": {
+      "P": 35,
+      "U": 1,
+      "blocks": 1,
+      "concrete_repairs": 3,
+      "partially_enumerated_cap": 1,
+      "series_profiles": [
+        {
+          "chain_lengths": [
+            3
+          ],
+          "chains": 1,
+          "concrete_repairs": 3,
+          "edit_histogram": {
+            "1": 3
+          },
+          "maximum_edits": 1,
+          "original_edges": 3
+        }
+      ],
+      "support": 3,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 15
+    },
+    "tcr-2010.01.18.uk.israel.livni": {
+      "P": 87,
+      "U": 0,
+      "blocks": 0,
+      "concrete_repairs": 1,
+      "partially_enumerated_cap": 0,
+      "series_profiles": [],
+      "support": 0,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 53
+    },
+    "tcr-2010.02.03.cross.quake.resistant.housing": {
+      "P": 138,
+      "U": 1,
+      "blocks": 1,
+      "concrete_repairs": 3,
+      "partially_enumerated_cap": 1,
+      "series_profiles": [
+        {
+          "chain_lengths": [
+            3
+          ],
+          "chains": 1,
+          "concrete_repairs": 3,
+          "edit_histogram": {
+            "1": 3
+          },
+          "maximum_edits": 1,
+          "original_edges": 3
+        }
+      ],
+      "support": 3,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 91
+    },
+    "tcr-2010.02.05.sotu.crowley.column": {
+      "P": 20,
+      "U": 0,
+      "blocks": 0,
+      "concrete_repairs": 1,
+      "partially_enumerated_cap": 0,
+      "series_profiles": [],
+      "support": 0,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 9
+    },
+    "tcr-2010.02.06.iran.nuclear": {
+      "P": 75,
+      "U": 0,
+      "blocks": 0,
+      "concrete_repairs": 1,
+      "partially_enumerated_cap": 0,
+      "series_profiles": [],
+      "support": 0,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 40
+    },
+    "tcr-2010.02.07.japan.prius.recall.ft": {
+      "P": 146,
+      "U": 0,
+      "blocks": 0,
+      "concrete_repairs": 1,
+      "partially_enumerated_cap": 0,
+      "series_profiles": [],
+      "support": 0,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 93
+    },
+    "tcr-2010.02.26.census.redistricting": {
+      "P": 119,
+      "U": 3,
+      "blocks": 1,
+      "concrete_repairs": 5,
+      "partially_enumerated_cap": 3,
+      "series_profiles": [
+        {
+          "chain_lengths": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "chains": 6,
+          "concrete_repairs": 5,
+          "edit_histogram": {
+            "1": 1,
+            "2": 3,
+            "3": 1
+          },
+          "maximum_edits": 3,
+          "original_edges": 6
+        }
+      ],
+      "support": 6,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 65
+    },
+    "tcr-2010.03.02.health.care": {
+      "P": 76,
+      "U": 0,
+      "blocks": 0,
+      "concrete_repairs": 1,
+      "partially_enumerated_cap": 0,
+      "series_profiles": [],
+      "support": 0,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 45
+    },
+    "tcr-2010.03.02.japan.unemployment.ft": {
+      "P": 64,
+      "U": 1,
+      "blocks": 1,
+      "concrete_repairs": 3,
+      "partially_enumerated_cap": 1,
+      "series_profiles": [
+        {
+          "chain_lengths": [
+            3
+          ],
+          "chains": 1,
+          "concrete_repairs": 3,
+          "edit_histogram": {
+            "1": 3
+          },
+          "maximum_edits": 1,
+          "original_edges": 3
+        }
+      ],
+      "support": 3,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 37
+    },
+    "tcr-2010.03.17.france.eta.policeman": {
+      "P": 119,
+      "U": 0,
+      "blocks": 0,
+      "concrete_repairs": 1,
+      "partially_enumerated_cap": 0,
+      "series_profiles": [],
+      "support": 0,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 76
+    },
+    "tcr-2010.03.22.africa.elephants.ivory.trade": {
+      "P": 96,
+      "U": 3,
+      "blocks": 1,
+      "concrete_repairs": 5,
+      "partially_enumerated_cap": 3,
+      "series_profiles": [
+        {
+          "chain_lengths": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "chains": 6,
+          "concrete_repairs": 5,
+          "edit_histogram": {
+            "1": 1,
+            "2": 3,
+            "3": 1
+          },
+          "maximum_edits": 3,
+          "original_edges": 6
+        }
+      ],
+      "support": 6,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 56
+    },
+    "tcr-2010.03.23.how.get.headhunted": {
+      "P": 83,
+      "U": 0,
+      "blocks": 0,
+      "concrete_repairs": 1,
+      "partially_enumerated_cap": 0,
+      "series_profiles": [],
+      "support": 0,
+      "unenumerated_blocks": 0,
+      "whole_graph_cycle_rank": 44
+    }
+  },
+  "scope": "Original decisive micro-F1, nonredundant deletion only; prediction file only; no gold-dependent assumption."
+}

@@ -1,0 +1,361 @@
+{
+  "checks": {
+    "applicable_rank_checked": 1242,
+    "four_vertex_inputs_considered": 1458,
+    "weighted_wide_family": {
+      "editable_optimum": 2,
+      "equality_frozen_optimum": 32,
+      "paths": 32
+    }
+  },
+  "corpora": {
+    "OmniTemp": {
+      "cost_saved_on_eligible_blocks": 721,
+      "documents": 20,
+      "editable_cost": 33876,
+      "eligible_blocks": 1,
+      "eligible_documents": 1,
+      "equal_deleted_on_eligible_blocks": 1,
+      "frozen_cost": 41785,
+      "strictly_improved_documents": 5
+    },
+    "TCR": {
+      "cost_saved_on_eligible_blocks": 0,
+      "documents": 25,
+      "editable_cost": 4587,
+      "eligible_blocks": 0,
+      "eligible_documents": 0,
+      "equal_deleted_on_eligible_blocks": 0,
+      "frozen_cost": 4587,
+      "strictly_improved_documents": 0
+    }
+  },
+  "documents": {
+    "omni-11": {
+      "corpus": "OmniTemp",
+      "editable_cost": 543,
+      "eligible": [],
+      "frozen_cost": 543,
+      "frozen_edits": 1
+    },
+    "omni-12": {
+      "corpus": "OmniTemp",
+      "editable_cost": 1881,
+      "eligible": [],
+      "frozen_cost": 1881,
+      "frozen_edits": 3
+    },
+    "omni-13": {
+      "corpus": "OmniTemp",
+      "editable_cost": 1049,
+      "eligible": [],
+      "frozen_cost": 1049,
+      "frozen_edits": 2
+    },
+    "omni-14": {
+      "corpus": "OmniTemp",
+      "editable_cost": 342,
+      "eligible": [],
+      "frozen_cost": 342,
+      "frozen_edits": 1
+    },
+    "omni-15": {
+      "corpus": "OmniTemp",
+      "editable_cost": 906,
+      "eligible": [
+        {
+          "assertions": 10,
+          "cut_size": 3,
+          "deleted_equality": true,
+          "equality_cost": 906,
+          "events": 5,
+          "optimal_cost": 906,
+          "strict_cut_cost": 1627
+        }
+      ],
+      "frozen_cost": 1627,
+      "frozen_edits": 3
+    },
+    "omni-16": {
+      "corpus": "OmniTemp",
+      "editable_cost": 4160,
+      "eligible": [],
+      "frozen_cost": 4198,
+      "frozen_edits": 9
+    },
+    "omni-17": {
+      "corpus": "OmniTemp",
+      "editable_cost": 948,
+      "eligible": [],
+      "frozen_cost": 948,
+      "frozen_edits": 2
+    },
+    "omni-18": {
+      "corpus": "OmniTemp",
+      "editable_cost": 3738,
+      "eligible": [],
+      "frozen_cost": 3738,
+      "frozen_edits": 7
+    },
+    "omni-19": {
+      "corpus": "OmniTemp",
+      "editable_cost": 2932,
+      "eligible": [],
+      "frozen_cost": 2932,
+      "frozen_edits": 5
+    },
+    "omni-20": {
+      "corpus": "OmniTemp",
+      "editable_cost": 2864,
+      "eligible": [],
+      "frozen_cost": 4890,
+      "frozen_edits": 9
+    },
+    "omni-21": {
+      "corpus": "OmniTemp",
+      "editable_cost": 1097,
+      "eligible": [],
+      "frozen_cost": 1097,
+      "frozen_edits": 2
+    },
+    "omni-22": {
+      "corpus": "OmniTemp",
+      "editable_cost": 1435,
+      "eligible": [],
+      "frozen_cost": 2028,
+      "frozen_edits": 4
+    },
+    "omni-23": {
+      "corpus": "OmniTemp",
+      "editable_cost": 0,
+      "eligible": [],
+      "frozen_cost": 0,
+      "frozen_edits": 0
+    },
+    "omni-24": {
+      "corpus": "OmniTemp",
+      "editable_cost": 482,
+      "eligible": [],
+      "frozen_cost": 482,
+      "frozen_edits": 1
+    },
+    "omni-25": {
+      "corpus": "OmniTemp",
+      "editable_cost": 1996,
+      "eligible": [],
+      "frozen_cost": 1996,
+      "frozen_edits": 4
+    },
+    "omni-26": {
+      "corpus": "OmniTemp",
+      "editable_cost": 1186,
+      "eligible": [],
+      "frozen_cost": 5717,
+      "frozen_edits": 8
+    },
+    "omni-27": {
+      "corpus": "OmniTemp",
+      "editable_cost": 3607,
+      "eligible": [],
+      "frozen_cost": 3607,
+      "frozen_edits": 7
+    },
+    "omni-28": {
+      "corpus": "OmniTemp",
+      "editable_cost": 1998,
+      "eligible": [],
+      "frozen_cost": 1998,
+      "frozen_edits": 4
+    },
+    "omni-29": {
+      "corpus": "OmniTemp",
+      "editable_cost": 1506,
+      "eligible": [],
+      "frozen_cost": 1506,
+      "frozen_edits": 3
+    },
+    "omni-30": {
+      "corpus": "OmniTemp",
+      "editable_cost": 1206,
+      "eligible": [],
+      "frozen_cost": 1206,
+      "frozen_edits": 2
+    },
+    "tcr-2010.01.01.iran.moussavi": {
+      "corpus": "TCR",
+      "editable_cost": 0,
+      "eligible": [],
+      "frozen_cost": 0,
+      "frozen_edits": 0
+    },
+    "tcr-2010.01.02.pakistan.attacks": {
+      "corpus": "TCR",
+      "editable_cost": 0,
+      "eligible": [],
+      "frozen_cost": 0,
+      "frozen_edits": 0
+    },
+    "tcr-2010.01.03.japan.jal.airlines.ft": {
+      "corpus": "TCR",
+      "editable_cost": 0,
+      "eligible": [],
+      "frozen_cost": 0,
+      "frozen_edits": 0
+    },
+    "tcr-2010.01.06.tennis.qatar.federer.nadal": {
+      "corpus": "TCR",
+      "editable_cost": 892,
+      "eligible": [],
+      "frozen_cost": 892,
+      "frozen_edits": 2
+    },
+    "tcr-2010.01.07.water.justice": {
+      "corpus": "TCR",
+      "editable_cost": 0,
+      "eligible": [],
+      "frozen_cost": 0,
+      "frozen_edits": 0
+    },
+    "tcr-2010.01.07.winter.weather": {
+      "corpus": "TCR",
+      "editable_cost": 0,
+      "eligible": [],
+      "frozen_cost": 0,
+      "frozen_edits": 0
+    },
+    "tcr-2010.01.08.facebook.bra.color": {
+      "corpus": "TCR",
+      "editable_cost": 343,
+      "eligible": [],
+      "frozen_cost": 343,
+      "frozen_edits": 1
+    },
+    "tcr-2010.01.12.haiti.earthquake": {
+      "corpus": "TCR",
+      "editable_cost": 816,
+      "eligible": [],
+      "frozen_cost": 816,
+      "frozen_edits": 2
+    },
+    "tcr-2010.01.12.turkey.israel": {
+      "corpus": "TCR",
+      "editable_cost": 403,
+      "eligible": [],
+      "frozen_cost": 403,
+      "frozen_edits": 1
+    },
+    "tcr-2010.01.12.uk.islamist.group.ban": {
+      "corpus": "TCR",
+      "editable_cost": 0,
+      "eligible": [],
+      "frozen_cost": 0,
+      "frozen_edits": 0
+    },
+    "tcr-2010.01.13.google.china.exit": {
+      "corpus": "TCR",
+      "editable_cost": 355,
+      "eligible": [],
+      "frozen_cost": 355,
+      "frozen_edits": 1
+    },
+    "tcr-2010.01.13.haiti.un.mission": {
+      "corpus": "TCR",
+      "editable_cost": 0,
+      "eligible": [],
+      "frozen_cost": 0,
+      "frozen_edits": 0
+    },
+    "tcr-2010.01.13.mexico.human.traffic.drug": {
+      "corpus": "TCR",
+      "editable_cost": 0,
+      "eligible": [],
+      "frozen_cost": 0,
+      "frozen_edits": 0
+    },
+    "tcr-2010.01.18.sherlock.holmes.tourism.london": {
+      "corpus": "TCR",
+      "editable_cost": 363,
+      "eligible": [],
+      "frozen_cost": 363,
+      "frozen_edits": 1
+    },
+    "tcr-2010.01.18.uk.israel.livni": {
+      "corpus": "TCR",
+      "editable_cost": 0,
+      "eligible": [],
+      "frozen_cost": 0,
+      "frozen_edits": 0
+    },
+    "tcr-2010.02.03.cross.quake.resistant.housing": {
+      "corpus": "TCR",
+      "editable_cost": 361,
+      "eligible": [],
+      "frozen_cost": 361,
+      "frozen_edits": 1
+    },
+    "tcr-2010.02.05.sotu.crowley.column": {
+      "corpus": "TCR",
+      "editable_cost": 0,
+      "eligible": [],
+      "frozen_cost": 0,
+      "frozen_edits": 0
+    },
+    "tcr-2010.02.06.iran.nuclear": {
+      "corpus": "TCR",
+      "editable_cost": 0,
+      "eligible": [],
+      "frozen_cost": 0,
+      "frozen_edits": 0
+    },
+    "tcr-2010.02.07.japan.prius.recall.ft": {
+      "corpus": "TCR",
+      "editable_cost": 0,
+      "eligible": [],
+      "frozen_cost": 0,
+      "frozen_edits": 0
+    },
+    "tcr-2010.02.26.census.redistricting": {
+      "corpus": "TCR",
+      "editable_cost": 396,
+      "eligible": [],
+      "frozen_cost": 396,
+      "frozen_edits": 1
+    },
+    "tcr-2010.03.02.health.care": {
+      "corpus": "TCR",
+      "editable_cost": 0,
+      "eligible": [],
+      "frozen_cost": 0,
+      "frozen_edits": 0
+    },
+    "tcr-2010.03.02.japan.unemployment.ft": {
+      "corpus": "TCR",
+      "editable_cost": 316,
+      "eligible": [],
+      "frozen_cost": 316,
+      "frozen_edits": 1
+    },
+    "tcr-2010.03.17.france.eta.policeman": {
+      "corpus": "TCR",
+      "editable_cost": 0,
+      "eligible": [],
+      "frozen_cost": 0,
+      "frozen_edits": 0
+    },
+    "tcr-2010.03.22.africa.elephants.ivory.trade": {
+      "corpus": "TCR",
+      "editable_cost": 342,
+      "eligible": [],
+      "frozen_cost": 342,
+      "frozen_edits": 1
+    },
+    "tcr-2010.03.23.how.get.headhunted": {
+      "corpus": "TCR",
+      "editable_cost": 0,
+      "eligible": [],
+      "frozen_cost": 0,
+      "frozen_edits": 0
+    }
+  },
+  "scope": "Post-hoc: mandatory retention of every predicted equality versus editable equalities; all original weights and candidate pairs unchanged."
+}

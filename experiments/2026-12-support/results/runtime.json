@@ -1,0 +1,12 @@
+{
+  "arch": "x86_64",
+  "dp_limits": {
+    "max_transitions_per_block": 5000000,
+    "max_vertices_per_block": 18
+  },
+  "numpy": "2.3.5",
+  "python": "3.12.16",
+  "scipy": "1.17.0",
+  "scipy_milp_threads": 1,
+  "seconds_per_doc_per_mip_or_ihs": 3.0
+}

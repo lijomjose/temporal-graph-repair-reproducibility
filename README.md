@@ -12,7 +12,7 @@ Python 3.12 is sufficient for the first command. It recalculates every data row 
 python manuscript/lre/audit_tables.py
 ```
 
-Expected: 20 data rows, four exact methods agree on 45 documents; TCR has 12,757,500 repairs and a maximum of 30 edits; the best OmniTemp score is in [56.7681%, 59.1075%]. To draw the figure, install matplotlib and run `python manuscript/lre/figure.py`. The figure displays attained endpoints for each edit count; intermediate scores are not implied.
+Expected: 20 data rows, four exact methods agree on 45 documents; TCR has 12,757,500 repairs and a maximum of 30 edits; the best OmniTemp score is in [56.7681%, 59.1075%]. To draw the figure (PNG and PDF), install matplotlib and run `python manuscript/lre/figure.py`. The figure displays attained endpoints for each edit count; intermediate scores are not implied.
 
 ## Reconstruct the inputs and replay the analysis
 

@@ -1,0 +1,413 @@
+{
+  "candidate_counts": {
+    "OmniTemp train OOF": 2401,
+    "TCR published scores": 2646
+  },
+  "candidate_label_sha256": "c46949e6f43453ee62f0c8f4033ac59ab8d8dfefd3d4559dc49f4a409b6adc0e",
+  "gold_manifest_sha256": "fd1764786d46fbb0f87477445bd56ce6d7358eddfd01b25b48f6ae40a8bb47bd",
+  "inputs": [
+    {
+      "bytes": 1183,
+      "git_blob": "c19152368672f61f403249b5d97ca0a29ff45c56",
+      "local_alias": "omni/README.md",
+      "path": "tre_datasets/OmniTemp/README.md",
+      "repo": "AlonEirew/event-relation-resources",
+      "revision": "e4ea4055fbfeae79ac570252a18f198acaf2da5a",
+      "sha256": "eafd8949f1e5434e849195b1c3aa159bfb27cc01c4634f9bcc10224e36e76c87"
+    },
+    {
+      "bytes": 4199,
+      "git_blob": "96b18dddc3c837c7f464e32c73e159ee7bf107a9",
+      "local_alias": "omni/LICENSE.txt",
+      "path": "tre_datasets/OmniTemp/LICENSE.txt",
+      "repo": "AlonEirew/event-relation-resources",
+      "revision": "e4ea4055fbfeae79ac570252a18f198acaf2da5a",
+      "sha256": "6337c39b6a038298713f30f64f75cceb3f241d279f41e98adfdb04cf85c3a071"
+    },
+    {
+      "bytes": 25523,
+      "git_blob": "c2c5d3f616c2798c76f77e851e745d4b4785171e",
+      "local_alias": "omni/train/11_final.json",
+      "path": "tre_datasets/OmniTemp/train/11_final.json",
+      "repo": "AlonEirew/event-relation-resources",
+      "revision": "e4ea4055fbfeae79ac570252a18f198acaf2da5a",
+      "sha256": "b25ab9c49336e0b79a102f49266309108620aa398af3403f38999fa4b805d337"
+    },
+    {
+      "bytes": 26108,
+      "git_blob": "c5b66541405787eaa3abda281ae1088f9718c91c",
+      "local_alias": "omni/train/12_final.json",
+      "path": "tre_datasets/OmniTemp/train/12_final.json",
+      "repo": "AlonEirew/event-relation-resources",
+      "revision": "e4ea4055fbfeae79ac570252a18f198acaf2da5a",
+      "sha256": "4287a2fbd78335f4169ac82af76103695f5ca3ff5cb8fbf3d67a30d18a8c463c"
+    },
+    {
+      "bytes": 26195,
+      "git_blob": "10a5a6423f4013e016adb158c1cffe295f790148",
+      "local_alias": "omni/train/13_final.json",
+      "path": "tre_datasets/OmniTemp/train/13_final.json",
+      "repo": "AlonEirew/event-relation-resources",
+      "revision": "e4ea4055fbfeae79ac570252a18f198acaf2da5a",
+      "sha256": "7c0be73f0065cbfd6f0e7b4100f368d96fa3c087632da9a8d0f2808c07038bab"
+    },
+    {
+      "bytes": 26264,
+      "git_blob": "683aaee098106ecb1c42e363f7db712926f3e32b",
+      "local_alias": "omni/train/14_final.json",
+      "path": "tre_datasets/OmniTemp/train/14_final.json",
+      "repo": "AlonEirew/event-relation-resources",
+      "revision": "e4ea4055fbfeae79ac570252a18f198acaf2da5a",
+      "sha256": "96f6ba8042b770caaadb4fb41863d94969ab2ea120eae3c70fe50cb27c9c37ed"
+    },
+    {
+      "bytes": 23136,
+      "git_blob": "8952dc36ce9f41448b556ec51cc3a63a3010adf0",
+      "local_alias": "omni/train/15_final.json",
+      "path": "tre_datasets/OmniTemp/train/15_final.json",
+      "repo": "AlonEirew/event-relation-resources",
+      "revision": "e4ea4055fbfeae79ac570252a18f198acaf2da5a",
+      "sha256": "0b10d5b817d15947e7c2b7784925e7289f886c8f2e4a77111043bef1ba65a4c8"
+    },
+    {
+      "bytes": 28597,
+      "git_blob": "d7e820109669a193ef5794df403f9add3dedd3b4",
+      "local_alias": "omni/train/16_final.json",
+      "path": "tre_datasets/OmniTemp/train/16_final.json",
+      "repo": "AlonEirew/event-relation-resources",
+      "revision": "e4ea4055fbfeae79ac570252a18f198acaf2da5a",
+      "sha256": "aec2ba50f01599be46faccb4a183bece7372d5069887fd5112eedb1f05b56ca1"
+    },
+    {
+      "bytes": 28359,
+      "git_blob": "f4cb6e3cd442054aa2a3b64542f5c056c58a2c25",
+      "local_alias": "omni/train/17_final.json",
+      "path": "tre_datasets/OmniTemp/train/17_final.json",
+      "repo": "AlonEirew/event-relation-resources",
+      "revision": "e4ea4055fbfeae79ac570252a18f198acaf2da5a",
+      "sha256": "9c598b8a349ac96516fe1897dd3fdd3cfa395677a168d69088cf83a21f8fa64f"
+    },
+    {
+      "bytes": 21769,
+      "git_blob": "74515885c57b6d92dd36777e60ba9c8358c86bb6",
+      "local_alias": "omni/train/18_final.json",
+      "path": "tre_datasets/OmniTemp/train/18_final.json",
+      "repo": "AlonEirew/event-relation-resources",
+      "revision": "e4ea4055fbfeae79ac570252a18f198acaf2da5a",
+      "sha256": "5994c979d2648b086028d9f24fe8a6064a9ba115e15aa9ee8f9968f55d5a5ad4"
+    },
+    {
+      "bytes": 27894,
+      "git_blob": "db9f25c30d13597a83840b0f8c080a038fd42e89",
+      "local_alias": "omni/train/19_final.json",
+      "path": "tre_datasets/OmniTemp/train/19_final.json",
+      "repo": "AlonEirew/event-relation-resources",
+      "revision": "e4ea4055fbfeae79ac570252a18f198acaf2da5a",
+      "sha256": "8061e14f1e19377e0681d5ec6ca84fd6f664092e3552938685e9e46108068f33"
+    },
+    {
+      "bytes": 26058,
+      "git_blob": "29893d935fb1e2d5f161dadb755705c7e3628d2f",
+      "local_alias": "omni/train/20_final.json",
+      "path": "tre_datasets/OmniTemp/train/20_final.json",
+      "repo": "AlonEirew/event-relation-resources",
+      "revision": "e4ea4055fbfeae79ac570252a18f198acaf2da5a",
+      "sha256": "0ab26d4aca67b15d9f2c1b1884f834b4457d858c35a27afb0ad0a0bd6dc0f15c"
+    },
+    {
+      "bytes": 29509,
+      "git_blob": "01f846a640ab407027956f9942c018c0ea3c25a1",
+      "local_alias": "omni/train/21_final.json",
+      "path": "tre_datasets/OmniTemp/train/21_final.json",
+      "repo": "AlonEirew/event-relation-resources",
+      "revision": "e4ea4055fbfeae79ac570252a18f198acaf2da5a",
+      "sha256": "1b99573ba189833003ac2ec9ba2b4612822119dc6f8f0ee525bc197a19c78642"
+    },
+    {
+      "bytes": 22627,
+      "git_blob": "ead8b39d1268e81e25d8dd72e3040ba11b560cec",
+      "local_alias": "omni/train/22_final.json",
+      "path": "tre_datasets/OmniTemp/train/22_final.json",
+      "repo": "AlonEirew/event-relation-resources",
+      "revision": "e4ea4055fbfeae79ac570252a18f198acaf2da5a",
+      "sha256": "1e4b97e6fb3f0d8d4c970583066e30fa60f0bc23233cb6fc9cda9badadcb3025"
+    },
+    {
+      "bytes": 25783,
+      "git_blob": "d84043ecc49609ceca62cf915fa5a048a377b29a",
+      "local_alias": "omni/train/23_final.json",
+      "path": "tre_datasets/OmniTemp/train/23_final.json",
+      "repo": "AlonEirew/event-relation-resources",
+      "revision": "e4ea4055fbfeae79ac570252a18f198acaf2da5a",
+      "sha256": "c57d690e8f28a4f5216528e55780eea593928068785fbadd326352aa928389ca"
+    },
+    {
+      "bytes": 26427,
+      "git_blob": "fbf91e375ecc2c7ab1f9495ca9d255a6bc33a9e1",
+      "local_alias": "omni/train/24_final.json",
+      "path": "tre_datasets/OmniTemp/train/24_final.json",
+      "repo": "AlonEirew/event-relation-resources",
+      "revision": "e4ea4055fbfeae79ac570252a18f198acaf2da5a",
+      "sha256": "b4122f11349239b8dde8be5a5bb30ed56bb69c665cd4e5b86c96e769cd258dff"
+    },
+    {
+      "bytes": 26366,
+      "git_blob": "c39518c0996b15301bd0b446d8efa4f080350fd0",
+      "local_alias": "omni/train/25_final.json",
+      "path": "tre_datasets/OmniTemp/train/25_final.json",
+      "repo": "AlonEirew/event-relation-resources",
+      "revision": "e4ea4055fbfeae79ac570252a18f198acaf2da5a",
+      "sha256": "b794d1bb0e67a05de73d46772c219de78804bff555b665e8bab29b1f4066fb8d"
+    },
+    {
+      "bytes": 31276,
+      "git_blob": "a27864c38ab4fa344984821e6f0651645e3cb2bd",
+      "local_alias": "omni/train/26_final.json",
+      "path": "tre_datasets/OmniTemp/train/26_final.json",
+      "repo": "AlonEirew/event-relation-resources",
+      "revision": "e4ea4055fbfeae79ac570252a18f198acaf2da5a",
+      "sha256": "77edee7fac40cf1093bede5a742c2351d611b1c549960c2d55fad45ccac9452b"
+    },
+    {
+      "bytes": 26797,
+      "git_blob": "2ca81fc099e0e87dcdd96159867a836a3931a8d6",
+      "local_alias": "omni/train/27_final.json",
+      "path": "tre_datasets/OmniTemp/train/27_final.json",
+      "repo": "AlonEirew/event-relation-resources",
+      "revision": "e4ea4055fbfeae79ac570252a18f198acaf2da5a",
+      "sha256": "be1c8d2b96953f6c2f4388dd9e46f19e47b7fed841e585b8c11e1e986fc7c81c"
+    },
+    {
+      "bytes": 23866,
+      "git_blob": "28c89e1c608a3ef85fde51d509f46ea3fa68fd58",
+      "local_alias": "omni/train/28_final.json",
+      "path": "tre_datasets/OmniTemp/train/28_final.json",
+      "repo": "AlonEirew/event-relation-resources",
+      "revision": "e4ea4055fbfeae79ac570252a18f198acaf2da5a",
+      "sha256": "a2401def98792c23163544628108fcf345441e6aabc1576132871dd707e3824e"
+    },
+    {
+      "bytes": 30159,
+      "git_blob": "973fc119b4d3b83fd47d1fac2f20ac8d28c9de9c",
+      "local_alias": "omni/train/29_final.json",
+      "path": "tre_datasets/OmniTemp/train/29_final.json",
+      "repo": "AlonEirew/event-relation-resources",
+      "revision": "e4ea4055fbfeae79ac570252a18f198acaf2da5a",
+      "sha256": "03c6ed7051f8064170560415ec9cf993ecca9ab9bad6b9aa83da0da895198bf2"
+    },
+    {
+      "bytes": 28995,
+      "git_blob": "1cb11356ce4ff0d655019ccdc9c30fb3f5fe8c75",
+      "local_alias": "omni/train/30_final.json",
+      "path": "tre_datasets/OmniTemp/train/30_final.json",
+      "repo": "AlonEirew/event-relation-resources",
+      "revision": "e4ea4055fbfeae79ac570252a18f198acaf2da5a",
+      "sha256": "c62c5aaa8d0dcb29de98201b42ca706851b80d6d2cb8b9d2463ed74f9feaa2cb"
+    },
+    {
+      "bytes": 201889,
+      "git_blob": "88f14048963591583f8c8bc2691a3dc2f9bb38f7",
+      "local_alias": "ning/output/proposed_elmo_lr0.001_seed102.tcr.output",
+      "path": "output/proposed_elmo_lr0.001_seed102.tcr.output",
+      "repo": "qiangning/NeuralTemporalRelation-EMNLP19",
+      "revision": "f3015d5588b74341d98668d5a04897bea467c2ea",
+      "sha256": "d84f0e6265de9cd9c497216d4d0c050d8deaa06530869b23d3f9ff186d2d7664"
+    },
+    {
+      "bytes": 3333729,
+      "git_blob": "77faf3756a601ded592e0e6e775f1aa5d69bac6e",
+      "local_alias": "ning/data/tcr-temprel.xml",
+      "path": "data/tcr-temprel.xml",
+      "repo": "qiangning/NeuralTemporalRelation-EMNLP19",
+      "revision": "f3015d5588b74341d98668d5a04897bea467c2ea",
+      "sha256": "4b2cdec77dbb48785b02d7f48198e4255d17112a622928d4922e8b6953ed37f2"
+    },
+    {
+      "bytes": 6120,
+      "git_blob": "884c2f6d850339da13c713b89ceaca78500ca946",
+      "local_alias": "ning/README.md",
+      "path": "README.md",
+      "repo": "qiangning/NeuralTemporalRelation-EMNLP19",
+      "revision": "f3015d5588b74341d98668d5a04897bea467c2ea",
+      "sha256": "d55f88081265b716a92b9736e466dfe2c2186e5e824d85759106ae7af661426e"
+    },
+    {
+      "bytes": 14989,
+      "git_blob": "6084ebf10bfa5c4206ac822e7d8c8cf51e5f6db8",
+      "local_alias": "ning/exp_myLSTM.py",
+      "path": "exp_myLSTM.py",
+      "repo": "qiangning/NeuralTemporalRelation-EMNLP19",
+      "revision": "f3015d5588b74341d98668d5a04897bea467c2ea",
+      "sha256": "581c31421103d63f7bec285302d49a30307338e6294c4cabfdfd9613bb27a1a6"
+    },
+    {
+      "bytes": 1412,
+      "git_blob": "e40a96bb56d6ca4151e1f6f8722b6ce2e450f2ec",
+      "local_alias": "ning/TemporalDataSet.py",
+      "path": "TemporalDataSet.py",
+      "repo": "qiangning/NeuralTemporalRelation-EMNLP19",
+      "revision": "f3015d5588b74341d98668d5a04897bea467c2ea",
+      "sha256": "1e309bdd9093846178c79581f827a1d971584a985eed6cea7a7e571e053c5bf4"
+    },
+    {
+      "bytes": 1279,
+      "git_blob": "d7eb32ccc1ca849a6e6d84d31efc5e34e03b1bbd",
+      "local_alias": "ning/reproduce_proposed_elmo_eval.sh",
+      "path": "reproduce_proposed_elmo_eval.sh",
+      "repo": "qiangning/NeuralTemporalRelation-EMNLP19",
+      "revision": "f3015d5588b74341d98668d5a04897bea467c2ea",
+      "sha256": "d03dee16d8820f9aac5028921c07e6d5c7be32c0f36e7049a9429af840b05fc8"
+    }
+  ],
+  "labels_in_score_order": [
+    "BEFORE",
+    "AFTER",
+    "EQUAL",
+    "VAGUE"
+  ],
+  "omni": {
+    "folds": [
+      {
+        "fit": [
+          11,
+          12,
+          13,
+          14,
+          16,
+          17,
+          18,
+          19,
+          21,
+          22,
+          23,
+          24,
+          26,
+          27,
+          28,
+          29
+        ],
+        "predict": [
+          15,
+          20,
+          25,
+          30
+        ]
+      },
+      {
+        "fit": [
+          12,
+          13,
+          14,
+          15,
+          17,
+          18,
+          19,
+          20,
+          22,
+          23,
+          24,
+          25,
+          27,
+          28,
+          29,
+          30
+        ],
+        "predict": [
+          11,
+          16,
+          21,
+          26
+        ]
+      },
+      {
+        "fit": [
+          11,
+          13,
+          14,
+          15,
+          16,
+          18,
+          19,
+          20,
+          21,
+          23,
+          24,
+          25,
+          26,
+          28,
+          29,
+          30
+        ],
+        "predict": [
+          12,
+          17,
+          22,
+          27
+        ]
+      },
+      {
+        "fit": [
+          11,
+          12,
+          14,
+          15,
+          16,
+          17,
+          19,
+          20,
+          21,
+          22,
+          24,
+          25,
+          26,
+          27,
+          29,
+          30
+        ],
+        "predict": [
+          13,
+          18,
+          23,
+          28
+        ]
+      },
+      {
+        "fit": [
+          11,
+          12,
+          13,
+          15,
+          16,
+          17,
+          18,
+          20,
+          21,
+          22,
+          23,
+          25,
+          26,
+          27,
+          28,
+          30
+        ],
+        "predict": [
+          14,
+          19,
+          24,
+          29
+        ]
+      }
+    ],
+    "max_token_fivegram_jaccard_within_corpus": [
+      0.007712082262210797,
+      15,
+      30
+    ],
+    "source": "out-of-fold logistic; supplied mentions; no original relation/coreference/annotation index features"
+  },
+  "prediction_manifest_sha256": "513b1d2a024a1bc3aac72d66e7e2fcaaca2fda6f48497cf57bbb420b9cfd773e",
+  "versions": {
+    "numpy": "2.3.5",
+    "sklearn": "1.8.0"
+  }
+}
